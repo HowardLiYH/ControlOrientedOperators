@@ -1,0 +1,1 @@
+{"event":"routine_allowance","date":"2026-12-01","cpu_seconds":120.0,"charged_total":120.0,"scope":"local shell/setup, downloads, source reading/extraction, editing, git/publication, monitoring overhead; numerical tests/fits/analysis charged separately","cap":1800,"verification_report_reserve":300}
