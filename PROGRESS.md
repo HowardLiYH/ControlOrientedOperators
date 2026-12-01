@@ -12,5 +12,5 @@
 - [x] Maintained benchmark interface/development check; recovered failures preserved.
 - [x] Resource inventory, all raw results, figures, causal verification.
 - [x] Critical STOP decision and complete reproducibility package.
-- [ ] Public GitHub publication with verified exact commit.
+- [x] Public GitHub publication with verified scientific commit `81a71c669901796b061a04816fa44a36b62e282f`; delivery also identifies the final receipt commit.
 - [x] Stop scientific work for review; no next-stage execution.

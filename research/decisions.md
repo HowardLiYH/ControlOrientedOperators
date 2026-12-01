@@ -90,3 +90,19 @@ commit before returning for scientific review. GitHub CLI authentication
 initially appeared invalid inside the network-restricted sandbox; a
 network-enabled status check succeeded with the existing account. This was
 an access restriction, not a new scientific run or credential change.
+
+## 2026-12-01 — Public publication receipt
+
+Created https://github.com/HowardLiYH/ControlOrientedOperators with public
+visibility. The initial HTTPS push failed with HTTP 400 before a remote branch
+was created. A buffered HTTP/1.1 retry succeeded without changing any artifact.
+The connector independently confirmed public visibility and the default branch
+`codex/d0-d2-feasibility`; `git ls-remote` matched local scientific commit
+`81a71c669901796b061a04816fa44a36b62e282f` exactly. A final documentation-only
+commit records this receipt and is identified in the delivery message.
+
+All 121 manifest entries matched their saved byte counts and SHA-256 hashes
+before publication. The package contains 145 tracked files at the scientific
+commit, approximately 34.9 MB, with no file exceeding 50 MiB. Original CSV
+CRLF endings were retained; the whitespace audit passed with CRLF recognized.
+No further scientific run, modification or stage was initiated. Await review.

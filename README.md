@@ -1,8 +1,9 @@
 # Control-Relevant Operator Learning: D0–D2 feasibility
 
 Status: **D0–D2 COMPLETE; STOP recommended for this formulation.** Development
-only, 1 December 2026. Public release authorized; publication receipt will be
-recorded after the push. Scientific review is required before any subsequent
+only, 1 December 2026. Published in the public repository
+[HowardLiYH/ControlOrientedOperators](https://github.com/HowardLiYH/ControlOrientedOperators).
+Scientific review is required before any subsequent
 stage. No candidate algorithm, D3/D4 run, neural training or reserved reporting
 draw was executed.
 
@@ -58,3 +59,9 @@ Authoritative contracts remain unchanged in [contracts](contracts). The
 workspace was changed; no other project's scientific outcomes were reused.
 
 Only D0–D2 are authorized. Reserved reporting conditions remain unopened.
+
+Publication receipt: the complete scientific package was verified on the public
+default branch `codex/d0-d2-feasibility` at
+[`81a71c669901796b061a04816fa44a36b62e282f`](https://github.com/HowardLiYH/ControlOrientedOperators/commit/81a71c669901796b061a04816fa44a36b62e282f).
+The subsequent documentation commit records this receipt; its exact hash is
+provided in the delivery message. The numerical artifacts are unchanged.
