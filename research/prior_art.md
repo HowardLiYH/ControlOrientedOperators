@@ -1,0 +1,57 @@
+# Targeted primary-source audit — 2026-12-01
+
+Conclusion: no defensible novelty claim is established. Goal-aware reduced
+bases, balanced reduction, operator inference, task-aware identification and
+neural-operator-assisted control all precede this project. The internal feasibility
+test can reject necessity without proving that every possible new theorem is
+already known. This is a targeted audit, not an exhaustive systematic review.
+
+Reading statuses below distinguish relevant-method reading from a complete
+proof audit. PDF hashes refer only to files actually acquired locally, in
+source_locks.json; copyrighted papers are not redistributed. Primary source
+links identify the versions. No secondary search snippet supports a theorem.
+
+| Source/version; reading status | Setting, method and checked result | Exact overlap, distinction and implication |
+|---|---|---|
+| **Kärcher & Grepl (2014)**, ESAIM M2AN 48, 1615–1638, DOI 10.1051/m2an/2014012. [Primary article](https://www.numdam.org/item/10.1051/m2an/2014012.pdf). Sections 2, 3.1.1, 3.2, 3.4 read; selected proof steps inspected, not full proof independently re-proved. | Coercive affine-parametric parabolic control, state/adjoint reduced spaces, known full operators. Proposition 3.5/(3.16) bounds unconstrained control error via adjoint bounds and coercivity/regularization; Proposition 3.10/(3.37) bounds optimal-value error. Algorithm 1 uses state/adjoint POD-greedy sampling. Section 3.4 contrasts expensive optimal sampling with cheaper impulse sampling. | Choosing a representation for control/cost is established. Their known-operator certification is stronger than an estimated frozen-occupancy score. Unknown coefficients and lifted feedback under finite data are different assumptions, but do not alone establish a contribution. Do not call our balanced baseline a reproduction of these certificates. |
+| **Grepl & Patera (2005)**, ESAIM M2AN 39, 157–181, DOI 10.1051/m2an:2005006. [Primary article](https://numdam.org/item/M2AN_2005__39_1_157_0/). Sections 2–4 assumptions and Propositions 4.1, 4.4 read; proofs partially inspected. | Affine, coercive, **symmetric** bilinear forms; primal/dual reduced bases and offline/online output error certification. Proposition 4.4/(61)–(62) uses a primal/dual error product for a corrected linear output. | Output-aware approximation predates the proposal. Symmetry is not automatic for advection; our nonsymmetric transport operator does not inherit every theorem unchanged. Linear-output error differs from feedback regret. |
+| **Rowley (2005)**, *Model reduction for fluids, using balanced proper orthogonal decomposition*, IJBC 15(3), 997–1013. [Author manuscript](https://cwrowley.princeton.edu/papers/bt_ijbc3.pdf). POD and balanced truncation sections 2.1–2.2 and snapshot construction read. | POD optimizes snapshot projection energy. Balancing uses input reachability and output observability; primal/adjoint snapshots approximate their Gramians. Standard stable minimal input/output bounds do not constitute LQR cost guarantees. | The core distinction between energy and control-relevant directions is established. Our exact discrete square-root balancing is a conventional baseline, not a new finite-horizon method or a faithful reproduction of fluid experiments. |
+| **Peherstorfer & Willcox (2016)**, CMAME 306, 196–215, DOI 10.1016/j.cma.2016.03.025. [Author manuscript](https://kiwi.oden.utexas.edu/papers/Non-intrusive-model-reduction-Peherstorfer-Willcox.pdf). Section 3 least squares and Theorem 1/proof read. | Polynomial reduced operators learned from projected state/input/derivative data. Theorem 1 assumes convergent time stepping/derivative estimates and full-rank designs; its proof uses both time refinement and dimension approaching full order. | Reduced operator learning by least squares is established. Do not misread the theorem as recovery of any fixed-rank Galerkin model from arbitrary projected trajectories. Our discrete transition regression is a conventional adaptation, with possible closure bias for POD. |
+| **Mania, Tu & Recht (2019), arXiv:1902.07826v2**. [Primary paper](https://arxiv.org/abs/1902.07826v2). LQR setup, Theorem 1 and perturbation conditions read; full proof not audited. | Infinite-horizon certainty equivalence with stability margins, Riccati perturbation control and small errors yields quadratic suboptimality dependence. | Model error to control loss is known. Its constants/stability assumptions do not automatically apply to finite-horizon truncation or arbitrary unstable fitted models. Our finite-horizon square completion is derived directly. |
+| **Wagenmaker, Simchowitz & Jamieson (2021)**, ICML/PMLR 139. [Primary paper](https://proceedings.mlr.press/v139/wagenmaker21a/wagenmaker21a.pdf). Definitions 2.1–2.2, Assumption 2, Theorems 2.1–2.2 and proof sketch read; full supplementary proof not audited. | Model-task Hessian and inverse-information risk; task-optimal exploration with stable true dynamics, smooth task and sufficiently informative data. | Task-specific identification geometry is established. Their intervention changes acquisition; ours freezes common exogenous tapes. Neither that difference nor using spatial modes proves novelty. Retain strong certainty-equivalent physics/full identification. |
+| **Li et al. (ICLR 2021)**, *Fourier Neural Operator for Parametric Partial Differential Equations*, arXiv:2010.08895. [Primary paper](https://arxiv.org/abs/2010.08895). Section 4/Definition 3 and experiment setup read; downloaded PDF hash locked. | Learned complex Fourier kernel weights, truncated modes, nonlinear layers; parametric PDE solution mapping. Benchmarks use supervised field approximation. | Using Fourier coefficients does not make this pilot an FNO. FNO approximation performance does not establish closed-loop regret, advantage over known two-parameter physics, or a reason to train a network here. |
+| **Kovachki et al. (2023)**, JMLR 24(89), *Neural Operator: Learning Maps Between Function Spaces With Applications to PDEs*. [Primary entry](https://jmlr.org/papers/v24/21-1524.html). Abstract and framework summary screened; universal-approximation proof **not audited**. | Function-space operators and shared parameters across discretizations. | Relevant later framework, not a control-cost certificate or proof that learning is required. No theorem from this paper is used to validate the pilot. |
+| **Fabiani, Siettos & Kevrekidis**, *Equation-Free Coarse Control of Distributed Parameter Systems via Local Neural Operators*, **preprint**, arXiv:2509.23975v2 (25 May 2026). [Primary full text](https://arxiv.org/html/2509.23975v2). Sections III.A–C, equations (9)–(20), and numerical-figure description read. | Local neural timestepper, Krylov/Arnoldi slow subspace, actuator knowledge/probes, reduced infinite-horizon dLQR/pole placement lifted to Liouville–Bratu dynamics. | Neural operator + reduced dynamics + lifted control already exists. Their selected slow eigenspace is not our hypothetical cost-selected fixed mode pairs, but the broad combination is not new. Full empirical reproduction not attempted. |
+| **Kartmann, Manucci, Unger & Volkwein**, *Balancing-based model reduction for output-constrained optimal control of switched linear systems*, **preprint**, arXiv:2611.18424v1 (13 November 2026). [Primary full text](https://arxiv.org/html/2611.18424v1). Problem setup, Theorem 4 statement/proof opening, balancing section and 4.3 setting read; complete proof not audited. | Petrov–Galerkin reduction, quadratic tracking, input constraints and regularized output constraints; output/control a posteriori estimates and an advection–diffusion–reaction heating example. | Current direct overlap with control-oriented balancing/certification. Different switching/known-operator/constraint assumptions do not supply an automatic gap for our easier PDE. This recent source strengthens the need for a precise new theorem before continuing. |
+| **Zhang et al. (2024)**, ControlGym, PMLR 242, 181–196. [Paper](https://proceedings.mlr.press/v242/zhang24b.html), [pinned CDR source](https://github.com/xiangyuan-zhang/controlgym/blob/86f4d02680c1c5f20e1f6b3a846b5ed57cbc3852/controlgym/envs/convection_diffusion_reaction.py). Paper entry screened; CDR, parent reset/reward/observation/action and factory code inspected. | Independently maintained periodic PDE benchmark; native discrete actuation and time conventions differ from our reference. MIT code license verified. | Suitable small external development interface check after explicit adaptation. It is not the same continuous ZOH actuator model, and a custom reset/noise/cost protocol is not an official score. |
+| **Bhan, Bian, Krstic & Shi (2024)**, PDE Control Gym, PMLR 242, 1083–1095. [Paper](https://proceedings.mlr.press/v242/bhan24a.html), [pinned parabolic source](https://github.com/lukebhan/PDEControlGym/blob/96e1661954a0781c27cf015cf38845a81044403e/pde_control_gym/src/environments1d/parabolic.py). Entry screened; boundary update, explicit difference solver and reset code read. | Boundary actuation (Dirichlet/Neumann), explicit spatial/time update, configurable sensing, normalized boundary action, configurable reward. README declares CC BY-NC-SA 4.0. | Not a substitute for periodic distributed forcing. Not executed, no external validation claimed from it. Source license differs from ControlGym; no code redistributed. |
+
+## Search and citation-chasing log
+
+All queries below were issued on 2026-12-01 to web search; relevant hits were
+followed to primary publisher, author, repository or arXiv sources. Query wording
+is retained rather than retroactively constructing a systematic-review protocol.
+
+1. `Karcher Grepl 2014 A Posteriori Error Estimation reduced order parabolic optimal control pdf`
+2. `operator inference Peherstorfer Willcox 2016 data driven reduced models nonintrusive projection pdf`
+3. `balanced truncation model reduction LQR goal oriented Rowley 2005 pdf`
+4. `control aware system identification reduced order neural operators control cost 2025 2026`
+5. `Grepl Patera 2005 a posteriori error bounds parabolic reduced basis pdf`
+6. `control relevant identification Gevers 1993 identification for control from the early achievements latest developments primary`
+7. `goal oriented model reduction LQR balanced truncation control 2025 2026 mode selection`
+8. `Fourier Neural Operator parametric partial differential equations 2010.08895`
+
+Selection: exact mathematical overlap, strong classical challenge, current
+control-specific developments, and required benchmark contracts. Backward
+chasing: Kärcher–Grepl references/Section 3.4 to POD-greedy and adjoint reduction;
+Rowley's POD/balancing exposition to classical input/output guarantees;
+operator-inference Theorem 1 to full-rank least-squares perturbation conditions.
+Forward search located the 2026 balancing preprint; its references include
+Tröltzsch–Volkwein (2009) POD control estimates and certified switched MPC.
+Those additional papers are **leads, not fully read sources or novelty clearance**.
+
+Failed access: supplied DOI endpoints returned 403/unavailable; verified primary
+Numdam/author copies were obtained. An FNO HTML-v4 URL returned 404; the primary
+PDF was used. No citation, theorem identifier or empirical result was inferred
+from an inaccessible source. The current audit supports rejecting a broad
+novelty claim, not asserting exhaustive prior-art equivalence.

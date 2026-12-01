@@ -1,0 +1,75 @@
+{
+  "project": "D",
+  "stage": "D0-D2",
+  "status": "COMPLETE",
+  "hypothesis_status": "NOT_SUPPORTED",
+  "hypothesis_detail": {
+    "necessity_of_new_method": "NOT_SUPPORTED",
+    "H-D1": "MIXED_SMALL_KNOWN_REPRESENTATION_DIFFERENCES",
+    "H-D2": "NOT_TESTED_NO_CANDIDATE",
+    "H-D3": "NOT_TESTED"
+  },
+  "current_question": "Does a genuine control-relevant reduced-capacity/data/compute problem survive physical identification and classical reduction?",
+  "closest_prior_art": [
+    {
+      "source": "https://doi.org/10.1051/m2an/2014012",
+      "exact_overlap": "control/cost-oriented state-adjoint reduced bases and error certification",
+      "remaining_gap": "no demonstrated practical gap in this setting"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.cma.2016.03.025",
+      "exact_overlap": "least-squares reduced operator inference",
+      "remaining_gap": "no originality from discrete operator fitting"
+    },
+    {
+      "source": "https://arxiv.org/abs/2611.18424v1",
+      "exact_overlap": "balancing-based optimal-control reduction and error estimates",
+      "remaining_gap": "complete proof audit open; not a reason to continue after no-go"
+    }
+  ],
+  "mathematics": {
+    "established": "Fourier evolution, ZOH, Riccati, performance identity, Gramians, POD/balancing",
+    "verified_derivations": "real/complex signs and Parseval; lifted control; cross-time counterexample; declared cost tail",
+    "open_proof_obligation": "No new theorem established; D3 surrogate-to-resynthesized-control guarantee not attempted"
+  },
+  "strongest_baseline": {
+    "method": "D-PhysicsID and D-FullID",
+    "outcome": "oracle-equivalent costs to float64 precision on all 8 plant/cost cases",
+    "resource_use": "2 physical parameters; 4.103-7.038 ms physics fit; 0.679-0.834 ms full synthesis; actual deployed numeric state about 16 KiB",
+    "limitations": "known exact law or block structure, noiseless, full observations, four fixed corners"
+  },
+  "nontrivial_problem_exists": "NO",
+  "nontrivial_problem_scope": "within the initial contract; broader PDE problems remain open",
+  "candidate_needed": "NO",
+  "external_development_check": {
+    "status": "COMPLETE_DEVELOPMENT_INTERFACE_CHECK",
+    "source_and_version": "xiangyuan-zhang/controlgym@86f4d02680c1c5f20e1f6b3a846b5ed57cbc3852",
+    "finding_or_blocker": "native full OLS oracle-equivalent on four resets; POD8 excess 1.66-1.70%; dependency failures recovered and retained; not official scoring"
+  },
+  "verification": {
+    "passed": "15 numerical/artifact tests; all 4096 internal and 16 external raw cost rows reconstructed",
+    "failures": "preserved wrong-runtime, SSL, torch/numpy ABI and truncated-wheel failures; no final numerical gate failure",
+    "artifacts": "results/D2/logs/final-numerical-audit.txt; reference_verification.json"
+  },
+  "resources": {
+    "cpu_charged": 151.550733,
+    "cap": 1800,
+    "routine_allowance": 120,
+    "reserve": 300,
+    "peak_rss": 350404608,
+    "memory_accounting": "research/resources.md and results/D2/resource_inventory.json",
+    "limits": "Accelerate thread census unavailable; external numeric scratch estimated separately from RSS"
+  },
+  "claims_supported": "Strong classical methods cheaply solve this declared small development problem.",
+  "claims_not_supported": "Novel method/theorem, population or confirmatory benefit, noise/partial-observation robustness, universal PDE generalization.",
+  "recommendation": "STOP",
+  "next_single_hypothesis_and_gate": "None justified; scientific review only. New application-driven question requires separate approval.",
+  "source_and_reproduction_paths": [
+    "REPRODUCE.md",
+    "research/source_locks.json",
+    "results/D2/manifest.json"
+  ],
+  "protocol_commit": "28acc1f8e2c2ac9eaa3a784fb777636bbd6768f5",
+  "reporting_runs_executed": 0,
+  "candidate_fits_executed": 0
+}

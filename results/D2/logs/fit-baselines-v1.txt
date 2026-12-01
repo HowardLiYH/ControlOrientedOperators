@@ -1,0 +1,9 @@
+plant0 fits complete
+plant1 fits complete
+plant2 fits complete
+plant3 fits complete
+{
+  "model_cost_artifacts": 40,
+  "alias": "D-ReducedPrediction = D-LowFreq; no extra fit",
+  "truth_access": "not a learner argument"
+}

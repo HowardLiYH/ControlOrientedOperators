@@ -1,0 +1,4018 @@
+{
+  "artifacts": [
+    {
+      "path": "results/D2/external/models.npz",
+      "archive_bytes": 45840,
+      "numeric_uncompressed_bytes": 90112,
+      "arrays": {
+        "Aid": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "Bid": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        },
+        "V": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        },
+        "Ar": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "Br": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "Kfull": {
+          "shape": [
+            30,
+            8,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 61440
+        },
+        "Ksmall": {
+          "shape": [
+            30,
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        }
+      }
+    },
+    {
+      "path": "results/D2/external/traces.npz",
+      "archive_bytes": 150399,
+      "numeric_uncompressed_bytes": 157696,
+      "arrays": {
+        "0_FullTrue_states": {
+          "shape": [
+            31,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7936
+        },
+        "0_FullTrue_actions": {
+          "shape": [
+            30,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "0_FullID_states": {
+          "shape": [
+            31,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7936
+        },
+        "0_FullID_actions": {
+          "shape": [
+            30,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "0_POD8_states": {
+          "shape": [
+            31,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7936
+        },
+        "0_POD8_actions": {
+          "shape": [
+            30,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "0_Zero_states": {
+          "shape": [
+            31,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7936
+        },
+        "0_Zero_actions": {
+          "shape": [
+            30,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "1_FullTrue_states": {
+          "shape": [
+            31,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7936
+        },
+        "1_FullTrue_actions": {
+          "shape": [
+            30,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "1_FullID_states": {
+          "shape": [
+            31,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7936
+        },
+        "1_FullID_actions": {
+          "shape": [
+            30,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "1_POD8_states": {
+          "shape": [
+            31,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7936
+        },
+        "1_POD8_actions": {
+          "shape": [
+            30,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "1_Zero_states": {
+          "shape": [
+            31,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7936
+        },
+        "1_Zero_actions": {
+          "shape": [
+            30,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "2_FullTrue_states": {
+          "shape": [
+            31,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7936
+        },
+        "2_FullTrue_actions": {
+          "shape": [
+            30,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "2_FullID_states": {
+          "shape": [
+            31,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7936
+        },
+        "2_FullID_actions": {
+          "shape": [
+            30,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "2_POD8_states": {
+          "shape": [
+            31,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7936
+        },
+        "2_POD8_actions": {
+          "shape": [
+            30,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "2_Zero_states": {
+          "shape": [
+            31,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7936
+        },
+        "2_Zero_actions": {
+          "shape": [
+            30,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "3_FullTrue_states": {
+          "shape": [
+            31,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7936
+        },
+        "3_FullTrue_actions": {
+          "shape": [
+            30,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "3_FullID_states": {
+          "shape": [
+            31,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7936
+        },
+        "3_FullID_actions": {
+          "shape": [
+            30,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "3_POD8_states": {
+          "shape": [
+            31,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7936
+        },
+        "3_POD8_actions": {
+          "shape": [
+            30,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "3_Zero_states": {
+          "shape": [
+            31,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7936
+        },
+        "3_Zero_actions": {
+          "shape": [
+            30,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        }
+      }
+    },
+    {
+      "path": "results/D2/external/training.npz",
+      "archive_bytes": 109673,
+      "numeric_uncompressed_bytes": 115200,
+      "arrays": {
+        "X": {
+          "shape": [
+            200,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 51200
+        },
+        "U": {
+          "shape": [
+            200,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 12800
+        },
+        "Y": {
+          "shape": [
+            200,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 51200
+        }
+      }
+    },
+    {
+      "path": "results/D2/fd_field_-1.5_0.1.npz",
+      "archive_bytes": 15426,
+      "numeric_uncompressed_bytes": 16384,
+      "arrays": {
+        "xi": {
+          "shape": [
+            512
+          ],
+          "dtype": "float64",
+          "bytes": 4096
+        },
+        "reference": {
+          "shape": [
+            512
+          ],
+          "dtype": "float64",
+          "bytes": 4096
+        },
+        "mol": {
+          "shape": [
+            512
+          ],
+          "dtype": "float64",
+          "bytes": 4096
+        },
+        "initial": {
+          "shape": [
+            512
+          ],
+          "dtype": "float64",
+          "bytes": 4096
+        }
+      }
+    },
+    {
+      "path": "results/D2/fd_field_0.5_0.02.npz",
+      "archive_bytes": 15420,
+      "numeric_uncompressed_bytes": 16384,
+      "arrays": {
+        "xi": {
+          "shape": [
+            512
+          ],
+          "dtype": "float64",
+          "bytes": 4096
+        },
+        "reference": {
+          "shape": [
+            512
+          ],
+          "dtype": "float64",
+          "bytes": 4096
+        },
+        "mol": {
+          "shape": [
+            512
+          ],
+          "dtype": "float64",
+          "bytes": 4096
+        },
+        "initial": {
+          "shape": [
+            512
+          ],
+          "dtype": "float64",
+          "bytes": 4096
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant0_energy_D-Balanced.npz",
+      "archive_bytes": 7483,
+      "numeric_uncompressed_bytes": 6592,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        },
+        "S": {
+          "shape": [
+            8,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant0_energy_D-FullID.npz",
+      "archive_bytes": 15343,
+      "numeric_uncompressed_bytes": 32512,
+      "arrays": {
+        "A": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "B": {
+          "shape": [
+            32,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 256
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7680
+        },
+        "Wc_diagnostic": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "Wo_diagnostic": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant0_energy_D-LowFreq.npz",
+      "archive_bytes": 3202,
+      "numeric_uncompressed_bytes": 4544,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant0_energy_D-POD.npz",
+      "archive_bytes": 5247,
+      "numeric_uncompressed_bytes": 4544,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant0_energy_D-PhysicsID.npz",
+      "archive_bytes": 5102,
+      "numeric_uncompressed_bytes": 16144,
+      "arrays": {
+        "A": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "B": {
+          "shape": [
+            32,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 256
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7680
+        },
+        "theta": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "bytes": 16
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant0_spatial_D-Balanced.npz",
+      "archive_bytes": 7472,
+      "numeric_uncompressed_bytes": 6592,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        },
+        "S": {
+          "shape": [
+            8,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant0_spatial_D-FullID.npz",
+      "archive_bytes": 16537,
+      "numeric_uncompressed_bytes": 32512,
+      "arrays": {
+        "A": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "B": {
+          "shape": [
+            32,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 256
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7680
+        },
+        "Wc_diagnostic": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "Wo_diagnostic": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant0_spatial_D-LowFreq.npz",
+      "archive_bytes": 3211,
+      "numeric_uncompressed_bytes": 4544,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant0_spatial_D-POD.npz",
+      "archive_bytes": 5249,
+      "numeric_uncompressed_bytes": 4544,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant0_spatial_D-PhysicsID.npz",
+      "archive_bytes": 5135,
+      "numeric_uncompressed_bytes": 16144,
+      "arrays": {
+        "A": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "B": {
+          "shape": [
+            32,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 256
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7680
+        },
+        "theta": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "bytes": 16
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant1_energy_D-Balanced.npz",
+      "archive_bytes": 7490,
+      "numeric_uncompressed_bytes": 6592,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        },
+        "S": {
+          "shape": [
+            8,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant1_energy_D-FullID.npz",
+      "archive_bytes": 15258,
+      "numeric_uncompressed_bytes": 32512,
+      "arrays": {
+        "A": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "B": {
+          "shape": [
+            32,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 256
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7680
+        },
+        "Wc_diagnostic": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "Wo_diagnostic": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant1_energy_D-LowFreq.npz",
+      "archive_bytes": 3193,
+      "numeric_uncompressed_bytes": 4544,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant1_energy_D-POD.npz",
+      "archive_bytes": 5242,
+      "numeric_uncompressed_bytes": 4544,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant1_energy_D-PhysicsID.npz",
+      "archive_bytes": 5095,
+      "numeric_uncompressed_bytes": 16144,
+      "arrays": {
+        "A": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "B": {
+          "shape": [
+            32,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 256
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7680
+        },
+        "theta": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "bytes": 16
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant1_spatial_D-Balanced.npz",
+      "archive_bytes": 7495,
+      "numeric_uncompressed_bytes": 6592,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        },
+        "S": {
+          "shape": [
+            8,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant1_spatial_D-FullID.npz",
+      "archive_bytes": 16339,
+      "numeric_uncompressed_bytes": 32512,
+      "arrays": {
+        "A": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "B": {
+          "shape": [
+            32,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 256
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7680
+        },
+        "Wc_diagnostic": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "Wo_diagnostic": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant1_spatial_D-LowFreq.npz",
+      "archive_bytes": 3219,
+      "numeric_uncompressed_bytes": 4544,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant1_spatial_D-POD.npz",
+      "archive_bytes": 5228,
+      "numeric_uncompressed_bytes": 4544,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant1_spatial_D-PhysicsID.npz",
+      "archive_bytes": 5112,
+      "numeric_uncompressed_bytes": 16144,
+      "arrays": {
+        "A": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "B": {
+          "shape": [
+            32,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 256
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7680
+        },
+        "theta": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "bytes": 16
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant2_energy_D-Balanced.npz",
+      "archive_bytes": 7496,
+      "numeric_uncompressed_bytes": 6592,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        },
+        "S": {
+          "shape": [
+            8,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant2_energy_D-FullID.npz",
+      "archive_bytes": 15447,
+      "numeric_uncompressed_bytes": 32512,
+      "arrays": {
+        "A": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "B": {
+          "shape": [
+            32,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 256
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7680
+        },
+        "Wc_diagnostic": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "Wo_diagnostic": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant2_energy_D-LowFreq.npz",
+      "archive_bytes": 3203,
+      "numeric_uncompressed_bytes": 4544,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant2_energy_D-POD.npz",
+      "archive_bytes": 5250,
+      "numeric_uncompressed_bytes": 4544,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant2_energy_D-PhysicsID.npz",
+      "archive_bytes": 5120,
+      "numeric_uncompressed_bytes": 16144,
+      "arrays": {
+        "A": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "B": {
+          "shape": [
+            32,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 256
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7680
+        },
+        "theta": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "bytes": 16
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant2_spatial_D-Balanced.npz",
+      "archive_bytes": 7493,
+      "numeric_uncompressed_bytes": 6592,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        },
+        "S": {
+          "shape": [
+            8,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant2_spatial_D-FullID.npz",
+      "archive_bytes": 16644,
+      "numeric_uncompressed_bytes": 32512,
+      "arrays": {
+        "A": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "B": {
+          "shape": [
+            32,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 256
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7680
+        },
+        "Wc_diagnostic": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "Wo_diagnostic": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant2_spatial_D-LowFreq.npz",
+      "archive_bytes": 3212,
+      "numeric_uncompressed_bytes": 4544,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant2_spatial_D-POD.npz",
+      "archive_bytes": 5258,
+      "numeric_uncompressed_bytes": 4544,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant2_spatial_D-PhysicsID.npz",
+      "archive_bytes": 5140,
+      "numeric_uncompressed_bytes": 16144,
+      "arrays": {
+        "A": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "B": {
+          "shape": [
+            32,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 256
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7680
+        },
+        "theta": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "bytes": 16
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant3_energy_D-Balanced.npz",
+      "archive_bytes": 7491,
+      "numeric_uncompressed_bytes": 6592,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        },
+        "S": {
+          "shape": [
+            8,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant3_energy_D-FullID.npz",
+      "archive_bytes": 15152,
+      "numeric_uncompressed_bytes": 32512,
+      "arrays": {
+        "A": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "B": {
+          "shape": [
+            32,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 256
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7680
+        },
+        "Wc_diagnostic": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "Wo_diagnostic": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant3_energy_D-LowFreq.npz",
+      "archive_bytes": 3202,
+      "numeric_uncompressed_bytes": 4544,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant3_energy_D-POD.npz",
+      "archive_bytes": 5235,
+      "numeric_uncompressed_bytes": 4544,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant3_energy_D-PhysicsID.npz",
+      "archive_bytes": 5112,
+      "numeric_uncompressed_bytes": 16144,
+      "arrays": {
+        "A": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "B": {
+          "shape": [
+            32,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 256
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7680
+        },
+        "theta": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "bytes": 16
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant3_spatial_D-Balanced.npz",
+      "archive_bytes": 7482,
+      "numeric_uncompressed_bytes": 6592,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        },
+        "S": {
+          "shape": [
+            8,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant3_spatial_D-FullID.npz",
+      "archive_bytes": 16458,
+      "numeric_uncompressed_bytes": 32512,
+      "arrays": {
+        "A": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "B": {
+          "shape": [
+            32,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 256
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7680
+        },
+        "Wc_diagnostic": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "Wo_diagnostic": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant3_spatial_D-LowFreq.npz",
+      "archive_bytes": 3222,
+      "numeric_uncompressed_bytes": 4544,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant3_spatial_D-POD.npz",
+      "archive_bytes": 5240,
+      "numeric_uncompressed_bytes": 4544,
+      "arrays": {
+        "A": {
+          "shape": [
+            8,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 512
+        },
+        "B": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 64
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 1920
+        },
+        "T": {
+          "shape": [
+            32,
+            8
+          ],
+          "dtype": "float64",
+          "bytes": 2048
+        }
+      }
+    },
+    {
+      "path": "results/D2/fits/plant3_spatial_D-PhysicsID.npz",
+      "archive_bytes": 5121,
+      "numeric_uncompressed_bytes": 16144,
+      "arrays": {
+        "A": {
+          "shape": [
+            32,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 8192
+        },
+        "B": {
+          "shape": [
+            32,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 256
+        },
+        "K": {
+          "shape": [
+            30,
+            1,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 7680
+        },
+        "theta": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "bytes": 16
+        }
+      }
+    },
+    {
+      "path": "results/D2/training/plant0.npz",
+      "archive_bytes": 100632,
+      "numeric_uncompressed_bytes": 105600,
+      "arrays": {
+        "X": {
+          "shape": [
+            200,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 51200
+        },
+        "U": {
+          "shape": [
+            200,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 1600
+        },
+        "Y": {
+          "shape": [
+            200,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 51200
+        },
+        "segment": {
+          "shape": [
+            200
+          ],
+          "dtype": "int64",
+          "bytes": 1600
+        }
+      }
+    },
+    {
+      "path": "results/D2/training/plant1.npz",
+      "archive_bytes": 101225,
+      "numeric_uncompressed_bytes": 105600,
+      "arrays": {
+        "X": {
+          "shape": [
+            200,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 51200
+        },
+        "U": {
+          "shape": [
+            200,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 1600
+        },
+        "Y": {
+          "shape": [
+            200,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 51200
+        },
+        "segment": {
+          "shape": [
+            200
+          ],
+          "dtype": "int64",
+          "bytes": 1600
+        }
+      }
+    },
+    {
+      "path": "results/D2/training/plant2.npz",
+      "archive_bytes": 100600,
+      "numeric_uncompressed_bytes": 105600,
+      "arrays": {
+        "X": {
+          "shape": [
+            200,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 51200
+        },
+        "U": {
+          "shape": [
+            200,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 1600
+        },
+        "Y": {
+          "shape": [
+            200,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 51200
+        },
+        "segment": {
+          "shape": [
+            200
+          ],
+          "dtype": "int64",
+          "bytes": 1600
+        }
+      }
+    },
+    {
+      "path": "results/D2/training/plant3.npz",
+      "archive_bytes": 101118,
+      "numeric_uncompressed_bytes": 105600,
+      "arrays": {
+        "X": {
+          "shape": [
+            200,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 51200
+        },
+        "U": {
+          "shape": [
+            200,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 1600
+        },
+        "Y": {
+          "shape": [
+            200,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 51200
+        },
+        "segment": {
+          "shape": [
+            200
+          ],
+          "dtype": "int64",
+          "bytes": 1600
+        }
+      }
+    },
+    {
+      "path": "results/D2/trajectories.npz",
+      "archive_bytes": 32250216,
+      "numeric_uncompressed_bytes": 33488896,
+      "arrays": {
+        "p0_energy_D-FullTrue_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p0_energy_D-FullTrue_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p0_energy_D-PhysicsID_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p0_energy_D-PhysicsID_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p0_energy_D-FullID_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p0_energy_D-FullID_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p0_energy_D-LowFreq_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p0_energy_D-LowFreq_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p0_energy_D-POD_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p0_energy_D-POD_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p0_energy_D-Balanced_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p0_energy_D-Balanced_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p0_energy_D-ReducedPrediction_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p0_energy_D-ReducedPrediction_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p0_energy_D-Zero_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p0_energy_D-Zero_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p0_spatial_D-FullTrue_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p0_spatial_D-FullTrue_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p0_spatial_D-PhysicsID_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p0_spatial_D-PhysicsID_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p0_spatial_D-FullID_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p0_spatial_D-FullID_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p0_spatial_D-LowFreq_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p0_spatial_D-LowFreq_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p0_spatial_D-POD_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p0_spatial_D-POD_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p0_spatial_D-Balanced_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p0_spatial_D-Balanced_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p0_spatial_D-ReducedPrediction_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p0_spatial_D-ReducedPrediction_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p0_spatial_D-Zero_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p0_spatial_D-Zero_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p1_energy_D-FullTrue_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p1_energy_D-FullTrue_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p1_energy_D-PhysicsID_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p1_energy_D-PhysicsID_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p1_energy_D-FullID_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p1_energy_D-FullID_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p1_energy_D-LowFreq_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p1_energy_D-LowFreq_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p1_energy_D-POD_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p1_energy_D-POD_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p1_energy_D-Balanced_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p1_energy_D-Balanced_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p1_energy_D-ReducedPrediction_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p1_energy_D-ReducedPrediction_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p1_energy_D-Zero_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p1_energy_D-Zero_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p1_spatial_D-FullTrue_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p1_spatial_D-FullTrue_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p1_spatial_D-PhysicsID_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p1_spatial_D-PhysicsID_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p1_spatial_D-FullID_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p1_spatial_D-FullID_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p1_spatial_D-LowFreq_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p1_spatial_D-LowFreq_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p1_spatial_D-POD_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p1_spatial_D-POD_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p1_spatial_D-Balanced_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p1_spatial_D-Balanced_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p1_spatial_D-ReducedPrediction_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p1_spatial_D-ReducedPrediction_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p1_spatial_D-Zero_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p1_spatial_D-Zero_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p2_energy_D-FullTrue_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p2_energy_D-FullTrue_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p2_energy_D-PhysicsID_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p2_energy_D-PhysicsID_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p2_energy_D-FullID_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p2_energy_D-FullID_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p2_energy_D-LowFreq_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p2_energy_D-LowFreq_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p2_energy_D-POD_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p2_energy_D-POD_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p2_energy_D-Balanced_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p2_energy_D-Balanced_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p2_energy_D-ReducedPrediction_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p2_energy_D-ReducedPrediction_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p2_energy_D-Zero_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p2_energy_D-Zero_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p2_spatial_D-FullTrue_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p2_spatial_D-FullTrue_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p2_spatial_D-PhysicsID_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p2_spatial_D-PhysicsID_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p2_spatial_D-FullID_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p2_spatial_D-FullID_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p2_spatial_D-LowFreq_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p2_spatial_D-LowFreq_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p2_spatial_D-POD_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p2_spatial_D-POD_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p2_spatial_D-Balanced_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p2_spatial_D-Balanced_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p2_spatial_D-ReducedPrediction_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p2_spatial_D-ReducedPrediction_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p2_spatial_D-Zero_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p2_spatial_D-Zero_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p3_energy_D-FullTrue_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p3_energy_D-FullTrue_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p3_energy_D-PhysicsID_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p3_energy_D-PhysicsID_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p3_energy_D-FullID_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p3_energy_D-FullID_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p3_energy_D-LowFreq_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p3_energy_D-LowFreq_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p3_energy_D-POD_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p3_energy_D-POD_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p3_energy_D-Balanced_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p3_energy_D-Balanced_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p3_energy_D-ReducedPrediction_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p3_energy_D-ReducedPrediction_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p3_energy_D-Zero_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p3_energy_D-Zero_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p3_spatial_D-FullTrue_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p3_spatial_D-FullTrue_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p3_spatial_D-PhysicsID_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p3_spatial_D-PhysicsID_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p3_spatial_D-FullID_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p3_spatial_D-FullID_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p3_spatial_D-LowFreq_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p3_spatial_D-LowFreq_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p3_spatial_D-POD_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p3_spatial_D-POD_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p3_spatial_D-Balanced_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p3_spatial_D-Balanced_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p3_spatial_D-ReducedPrediction_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p3_spatial_D-ReducedPrediction_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        },
+        "p3_spatial_D-Zero_states": {
+          "shape": [
+            31,
+            64,
+            32
+          ],
+          "dtype": "float64",
+          "bytes": 507904
+        },
+        "p3_spatial_D-Zero_actions": {
+          "shape": [
+            30,
+            64,
+            1
+          ],
+          "dtype": "float64",
+          "bytes": 15360
+        }
+      }
+    }
+  ],
+  "model_deployment": [
+    {
+      "name": "plant0_energy_D-PhysicsID",
+      "dimension": 32,
+      "fitted_scalar_parameters": 2,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 8464,
+      "basis_array_bytes": 0,
+      "gain_bytes": 7680,
+      "persistent_numeric_bytes": 16144,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 0
+    },
+    {
+      "name": "plant0_energy_D-FullID",
+      "dimension": 32,
+      "fitted_scalar_parameters": 96,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 8448,
+      "basis_array_bytes": 0,
+      "gain_bytes": 7680,
+      "persistent_numeric_bytes": 16128,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 0
+    },
+    {
+      "name": "plant0_energy_D-LowFreq",
+      "dimension": 8,
+      "fitted_scalar_parameters": 72,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 2048,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 4544,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant0_energy_D-POD",
+      "dimension": 8,
+      "fitted_scalar_parameters": 72,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 2048,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 4544,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant0_energy_D-Balanced",
+      "dimension": 8,
+      "fitted_scalar_parameters": 0,
+      "full_teacher_parameters": 96,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 4096,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 6592,
+      "teacher_dense_bytes": 8448,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant0_spatial_D-PhysicsID",
+      "dimension": 32,
+      "fitted_scalar_parameters": 2,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 8464,
+      "basis_array_bytes": 0,
+      "gain_bytes": 7680,
+      "persistent_numeric_bytes": 16144,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 0
+    },
+    {
+      "name": "plant0_spatial_D-FullID",
+      "dimension": 32,
+      "fitted_scalar_parameters": 96,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 8448,
+      "basis_array_bytes": 0,
+      "gain_bytes": 7680,
+      "persistent_numeric_bytes": 16128,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 0
+    },
+    {
+      "name": "plant0_spatial_D-LowFreq",
+      "dimension": 8,
+      "fitted_scalar_parameters": 72,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 2048,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 4544,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant0_spatial_D-POD",
+      "dimension": 8,
+      "fitted_scalar_parameters": 72,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 2048,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 4544,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant0_spatial_D-Balanced",
+      "dimension": 8,
+      "fitted_scalar_parameters": 0,
+      "full_teacher_parameters": 96,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 4096,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 6592,
+      "teacher_dense_bytes": 8448,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant1_energy_D-PhysicsID",
+      "dimension": 32,
+      "fitted_scalar_parameters": 2,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 8464,
+      "basis_array_bytes": 0,
+      "gain_bytes": 7680,
+      "persistent_numeric_bytes": 16144,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 0
+    },
+    {
+      "name": "plant1_energy_D-FullID",
+      "dimension": 32,
+      "fitted_scalar_parameters": 96,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 8448,
+      "basis_array_bytes": 0,
+      "gain_bytes": 7680,
+      "persistent_numeric_bytes": 16128,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 0
+    },
+    {
+      "name": "plant1_energy_D-LowFreq",
+      "dimension": 8,
+      "fitted_scalar_parameters": 72,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 2048,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 4544,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant1_energy_D-POD",
+      "dimension": 8,
+      "fitted_scalar_parameters": 72,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 2048,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 4544,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant1_energy_D-Balanced",
+      "dimension": 8,
+      "fitted_scalar_parameters": 0,
+      "full_teacher_parameters": 96,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 4096,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 6592,
+      "teacher_dense_bytes": 8448,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant1_spatial_D-PhysicsID",
+      "dimension": 32,
+      "fitted_scalar_parameters": 2,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 8464,
+      "basis_array_bytes": 0,
+      "gain_bytes": 7680,
+      "persistent_numeric_bytes": 16144,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 0
+    },
+    {
+      "name": "plant1_spatial_D-FullID",
+      "dimension": 32,
+      "fitted_scalar_parameters": 96,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 8448,
+      "basis_array_bytes": 0,
+      "gain_bytes": 7680,
+      "persistent_numeric_bytes": 16128,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 0
+    },
+    {
+      "name": "plant1_spatial_D-LowFreq",
+      "dimension": 8,
+      "fitted_scalar_parameters": 72,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 2048,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 4544,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant1_spatial_D-POD",
+      "dimension": 8,
+      "fitted_scalar_parameters": 72,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 2048,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 4544,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant1_spatial_D-Balanced",
+      "dimension": 8,
+      "fitted_scalar_parameters": 0,
+      "full_teacher_parameters": 96,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 4096,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 6592,
+      "teacher_dense_bytes": 8448,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant2_energy_D-PhysicsID",
+      "dimension": 32,
+      "fitted_scalar_parameters": 2,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 8464,
+      "basis_array_bytes": 0,
+      "gain_bytes": 7680,
+      "persistent_numeric_bytes": 16144,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 0
+    },
+    {
+      "name": "plant2_energy_D-FullID",
+      "dimension": 32,
+      "fitted_scalar_parameters": 96,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 8448,
+      "basis_array_bytes": 0,
+      "gain_bytes": 7680,
+      "persistent_numeric_bytes": 16128,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 0
+    },
+    {
+      "name": "plant2_energy_D-LowFreq",
+      "dimension": 8,
+      "fitted_scalar_parameters": 72,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 2048,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 4544,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant2_energy_D-POD",
+      "dimension": 8,
+      "fitted_scalar_parameters": 72,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 2048,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 4544,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant2_energy_D-Balanced",
+      "dimension": 8,
+      "fitted_scalar_parameters": 0,
+      "full_teacher_parameters": 96,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 4096,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 6592,
+      "teacher_dense_bytes": 8448,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant2_spatial_D-PhysicsID",
+      "dimension": 32,
+      "fitted_scalar_parameters": 2,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 8464,
+      "basis_array_bytes": 0,
+      "gain_bytes": 7680,
+      "persistent_numeric_bytes": 16144,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 0
+    },
+    {
+      "name": "plant2_spatial_D-FullID",
+      "dimension": 32,
+      "fitted_scalar_parameters": 96,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 8448,
+      "basis_array_bytes": 0,
+      "gain_bytes": 7680,
+      "persistent_numeric_bytes": 16128,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 0
+    },
+    {
+      "name": "plant2_spatial_D-LowFreq",
+      "dimension": 8,
+      "fitted_scalar_parameters": 72,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 2048,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 4544,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant2_spatial_D-POD",
+      "dimension": 8,
+      "fitted_scalar_parameters": 72,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 2048,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 4544,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant2_spatial_D-Balanced",
+      "dimension": 8,
+      "fitted_scalar_parameters": 0,
+      "full_teacher_parameters": 96,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 4096,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 6592,
+      "teacher_dense_bytes": 8448,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant3_energy_D-PhysicsID",
+      "dimension": 32,
+      "fitted_scalar_parameters": 2,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 8464,
+      "basis_array_bytes": 0,
+      "gain_bytes": 7680,
+      "persistent_numeric_bytes": 16144,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 0
+    },
+    {
+      "name": "plant3_energy_D-FullID",
+      "dimension": 32,
+      "fitted_scalar_parameters": 96,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 8448,
+      "basis_array_bytes": 0,
+      "gain_bytes": 7680,
+      "persistent_numeric_bytes": 16128,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 0
+    },
+    {
+      "name": "plant3_energy_D-LowFreq",
+      "dimension": 8,
+      "fitted_scalar_parameters": 72,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 2048,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 4544,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant3_energy_D-POD",
+      "dimension": 8,
+      "fitted_scalar_parameters": 72,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 2048,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 4544,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant3_energy_D-Balanced",
+      "dimension": 8,
+      "fitted_scalar_parameters": 0,
+      "full_teacher_parameters": 96,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 4096,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 6592,
+      "teacher_dense_bytes": 8448,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant3_spatial_D-PhysicsID",
+      "dimension": 32,
+      "fitted_scalar_parameters": 2,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 8464,
+      "basis_array_bytes": 0,
+      "gain_bytes": 7680,
+      "persistent_numeric_bytes": 16144,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 0
+    },
+    {
+      "name": "plant3_spatial_D-FullID",
+      "dimension": 32,
+      "fitted_scalar_parameters": 96,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 8448,
+      "basis_array_bytes": 0,
+      "gain_bytes": 7680,
+      "persistent_numeric_bytes": 16128,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 0
+    },
+    {
+      "name": "plant3_spatial_D-LowFreq",
+      "dimension": 8,
+      "fitted_scalar_parameters": 72,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 2048,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 4544,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant3_spatial_D-POD",
+      "dimension": 8,
+      "fitted_scalar_parameters": 72,
+      "full_teacher_parameters": 0,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 2048,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 4544,
+      "teacher_dense_bytes": 0,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    },
+    {
+      "name": "plant3_spatial_D-Balanced",
+      "dimension": 8,
+      "fitted_scalar_parameters": 0,
+      "full_teacher_parameters": 96,
+      "model_array_bytes": 576,
+      "basis_array_bytes": 4096,
+      "gain_bytes": 1920,
+      "persistent_numeric_bytes": 6592,
+      "teacher_dense_bytes": 8448,
+      "shared_training_array_bytes": 104000,
+      "projection_multiply_adds_per_action": 256
+    }
+  ],
+  "shared_synthesis_prior_bytes": {
+    "actuator": 256,
+    "Q": 8192,
+    "Qf": 8192,
+    "R": 8,
+    "total": 16648
+  },
+  "one_plant_training_bytes": 104000,
+  "one_plant_segment_metadata_bytes": 1600,
+  "full_block_compact_parameter_bytes": 768,
+  "physical_coefficient_bytes": 16,
+  "actual_physics_expanded_model_plus_gain_bytes": 16144,
+  "research_state_note": "Saved tapes/diagnostics/trajectories are research evidence, not free online learner memory. Offline fits load complete tapes, counted separately; no online adaptation is implemented.",
+  "scratch_note": "Internal numerical processes including evaluation/figures had measured RSS below 128 MiB, so their numeric scratch necessarily fits that bound. External process includes Torch/Matplotlib imports; array inventory bounds planned scientific scratch below 16 MiB, but allocator-level external scratch was not separately instrumented. Process RSS remains below 2 GiB.",
+  "planning_calls": {
+    "internal_fitted": 40,
+    "internal_oracle": 8,
+    "reference_refinement": 24,
+    "external_preflight_oracle": 1,
+    "external_fitted": 2,
+    "horizon": 30,
+    "fixture_calls": "see tests and profile source; all CPU is charged"
+  },
+  "transition_counts": {
+    "internal_training": 800,
+    "internal_rollout_evaluation": 122880,
+    "internal_rollout_prediction": 35840,
+    "external_training": 200,
+    "external_evaluation": 480,
+    "external_interface_steps": 1
+  },
+  "no_gpu_or_cloud_spending": true
+}

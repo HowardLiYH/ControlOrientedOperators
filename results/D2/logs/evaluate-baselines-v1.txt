@@ -1,0 +1,450 @@
+[
+  {
+    "plant": 0,
+    "cost": "energy",
+    "method": "D-FullTrue",
+    "J": 2.8128424047442944,
+    "excess": 0.0
+  },
+  {
+    "plant": 0,
+    "cost": "energy",
+    "method": "D-PhysicsID",
+    "J": 2.8128424047442944,
+    "excess": 0.0
+  },
+  {
+    "plant": 0,
+    "cost": "energy",
+    "method": "D-FullID",
+    "J": 2.812842404744293,
+    "excess": -4.736374946933081e-16
+  },
+  {
+    "plant": 0,
+    "cost": "energy",
+    "method": "D-LowFreq",
+    "J": 2.8133035901134353,
+    "excess": 0.00016395705936568294
+  },
+  {
+    "plant": 0,
+    "cost": "energy",
+    "method": "D-POD",
+    "J": 2.8148846184360474,
+    "excess": 0.0007260320337565123
+  },
+  {
+    "plant": 0,
+    "cost": "energy",
+    "method": "D-Balanced",
+    "J": 2.8131021185652996,
+    "excess": 9.233145112117032e-05
+  },
+  {
+    "plant": 0,
+    "cost": "energy",
+    "method": "D-ReducedPrediction",
+    "J": 2.8133035901134353,
+    "excess": 0.00016395705936568294
+  },
+  {
+    "plant": 0,
+    "cost": "energy",
+    "method": "D-Zero",
+    "J": 3.940929753286654,
+    "excess": 0.4010488986655156
+  },
+  {
+    "plant": 0,
+    "cost": "spatial",
+    "method": "D-FullTrue",
+    "J": 3.176617982490823,
+    "excess": 0.0
+  },
+  {
+    "plant": 0,
+    "cost": "spatial",
+    "method": "D-PhysicsID",
+    "J": 3.1766179824908236,
+    "excess": 1.397993754042301e-16
+  },
+  {
+    "plant": 0,
+    "cost": "spatial",
+    "method": "D-FullID",
+    "J": 3.1766179824908223,
+    "excess": -2.795987508084602e-16
+  },
+  {
+    "plant": 0,
+    "cost": "spatial",
+    "method": "D-LowFreq",
+    "J": 3.177648300041274,
+    "excess": 0.0003243441786610507
+  },
+  {
+    "plant": 0,
+    "cost": "spatial",
+    "method": "D-POD",
+    "J": 3.179253764240445,
+    "excess": 0.0008297446416754522
+  },
+  {
+    "plant": 0,
+    "cost": "spatial",
+    "method": "D-Balanced",
+    "J": 3.177244303970464,
+    "excess": 0.00019716613174543428
+  },
+  {
+    "plant": 0,
+    "cost": "spatial",
+    "method": "D-ReducedPrediction",
+    "J": 3.177648300041274,
+    "excess": 0.0003243441786610507
+  },
+  {
+    "plant": 0,
+    "cost": "spatial",
+    "method": "D-Zero",
+    "J": 8.106706875080112,
+    "excess": 1.55199300632415
+  },
+  {
+    "plant": 1,
+    "cost": "energy",
+    "method": "D-FullTrue",
+    "J": 1.7959991183994797,
+    "excess": 0.0
+  },
+  {
+    "plant": 1,
+    "cost": "energy",
+    "method": "D-PhysicsID",
+    "J": 1.79599911839948,
+    "excess": 1.236329142092833e-16
+  },
+  {
+    "plant": 1,
+    "cost": "energy",
+    "method": "D-FullID",
+    "J": 1.7959991183994801,
+    "excess": 2.472658284185666e-16
+  },
+  {
+    "plant": 1,
+    "cost": "energy",
+    "method": "D-LowFreq",
+    "J": 1.7960057837017245,
+    "excess": 3.7111946083478007e-06
+  },
+  {
+    "plant": 1,
+    "cost": "energy",
+    "method": "D-POD",
+    "J": 1.7978134213397334,
+    "excess": 0.001010191442560721
+  },
+  {
+    "plant": 1,
+    "cost": "energy",
+    "method": "D-Balanced",
+    "J": 1.7960052571484286,
+    "excess": 3.4180133420209476e-06
+  },
+  {
+    "plant": 1,
+    "cost": "energy",
+    "method": "D-ReducedPrediction",
+    "J": 1.7960057837017245,
+    "excess": 3.7111946083478007e-06
+  },
+  {
+    "plant": 1,
+    "cost": "energy",
+    "method": "D-Zero",
+    "J": 2.725218824781101,
+    "excess": 0.5173831639793363
+  },
+  {
+    "plant": 1,
+    "cost": "spatial",
+    "method": "D-FullTrue",
+    "J": 2.1134133203101246,
+    "excess": 0.0
+  },
+  {
+    "plant": 1,
+    "cost": "spatial",
+    "method": "D-PhysicsID",
+    "J": 2.1134133203101246,
+    "excess": 0.0
+  },
+  {
+    "plant": 1,
+    "cost": "spatial",
+    "method": "D-FullID",
+    "J": 2.113413320310124,
+    "excess": -2.1012889697548441e-16
+  },
+  {
+    "plant": 1,
+    "cost": "spatial",
+    "method": "D-LowFreq",
+    "J": 2.113514579157962,
+    "excess": 4.791246788509618e-05
+  },
+  {
+    "plant": 1,
+    "cost": "spatial",
+    "method": "D-POD",
+    "J": 2.1160009572348053,
+    "excess": 0.0012243875345220958
+  },
+  {
+    "plant": 1,
+    "cost": "spatial",
+    "method": "D-Balanced",
+    "J": 2.1134656177599425,
+    "excess": 2.4745490773264548e-05
+  },
+  {
+    "plant": 1,
+    "cost": "spatial",
+    "method": "D-ReducedPrediction",
+    "J": 2.113514579157962,
+    "excess": 4.791246788509618e-05
+  },
+  {
+    "plant": 1,
+    "cost": "spatial",
+    "method": "D-Zero",
+    "J": 6.194122869585779,
+    "excess": 1.930862037283292
+  },
+  {
+    "plant": 2,
+    "cost": "energy",
+    "method": "D-FullTrue",
+    "J": 2.2898794453876077,
+    "excess": 0.0
+  },
+  {
+    "plant": 2,
+    "cost": "energy",
+    "method": "D-PhysicsID",
+    "J": 2.2898794453876077,
+    "excess": 0.0
+  },
+  {
+    "plant": 2,
+    "cost": "energy",
+    "method": "D-FullID",
+    "J": 2.2898794453876086,
+    "excess": 3.878712573664695e-16
+  },
+  {
+    "plant": 2,
+    "cost": "energy",
+    "method": "D-LowFreq",
+    "J": 2.2910457069713694,
+    "excess": 0.0005093113465474816
+  },
+  {
+    "plant": 2,
+    "cost": "energy",
+    "method": "D-POD",
+    "J": 2.291477322663988,
+    "excess": 0.0006977997377105609
+  },
+  {
+    "plant": 2,
+    "cost": "energy",
+    "method": "D-Balanced",
+    "J": 2.290896352597895,
+    "excess": 0.00044408766249050795
+  },
+  {
+    "plant": 2,
+    "cost": "energy",
+    "method": "D-ReducedPrediction",
+    "J": 2.2910457069713694,
+    "excess": 0.0005093113465474816
+  },
+  {
+    "plant": 2,
+    "cost": "energy",
+    "method": "D-Zero",
+    "J": 3.9409297532866505,
+    "excess": 0.7210206245681068
+  },
+  {
+    "plant": 2,
+    "cost": "spatial",
+    "method": "D-FullTrue",
+    "J": 2.8453471957925065,
+    "excess": 0.0
+  },
+  {
+    "plant": 2,
+    "cost": "spatial",
+    "method": "D-PhysicsID",
+    "J": 2.845347195792506,
+    "excess": -1.5607557858202669e-16
+  },
+  {
+    "plant": 2,
+    "cost": "spatial",
+    "method": "D-FullID",
+    "J": 2.845347195792507,
+    "excess": 1.5607557858202669e-16
+  },
+  {
+    "plant": 2,
+    "cost": "spatial",
+    "method": "D-LowFreq",
+    "J": 2.8466434633059525,
+    "excess": 0.00045557446042537517
+  },
+  {
+    "plant": 2,
+    "cost": "spatial",
+    "method": "D-POD",
+    "J": 2.8471458803810084,
+    "excess": 0.0006321494231570818
+  },
+  {
+    "plant": 2,
+    "cost": "spatial",
+    "method": "D-Balanced",
+    "J": 2.8464896547465037,
+    "excess": 0.00040151829473978186
+  },
+  {
+    "plant": 2,
+    "cost": "spatial",
+    "method": "D-ReducedPrediction",
+    "J": 2.8466434633059525,
+    "excess": 0.00045557446042537517
+  },
+  {
+    "plant": 2,
+    "cost": "spatial",
+    "method": "D-Zero",
+    "J": 8.106706875080109,
+    "excess": 1.8491099037290495
+  },
+  {
+    "plant": 3,
+    "cost": "energy",
+    "method": "D-FullTrue",
+    "J": 1.4193896172618319,
+    "excess": 0.0
+  },
+  {
+    "plant": 3,
+    "cost": "energy",
+    "method": "D-PhysicsID",
+    "J": 1.4193896172618319,
+    "excess": 0.0
+  },
+  {
+    "plant": 3,
+    "cost": "energy",
+    "method": "D-FullID",
+    "J": 1.4193896172618312,
+    "excess": -4.693100517813733e-16
+  },
+  {
+    "plant": 3,
+    "cost": "energy",
+    "method": "D-LowFreq",
+    "J": 1.4194010930164063,
+    "excess": 8.084992615716082e-06
+  },
+  {
+    "plant": 3,
+    "cost": "energy",
+    "method": "D-POD",
+    "J": 1.4196951789103178,
+    "excess": 0.00021527679558161445
+  },
+  {
+    "plant": 3,
+    "cost": "energy",
+    "method": "D-Balanced",
+    "J": 1.4193960871751745,
+    "excess": 4.558236346066777e-06
+  },
+  {
+    "plant": 3,
+    "cost": "energy",
+    "method": "D-ReducedPrediction",
+    "J": 1.4194010930164063,
+    "excess": 8.084992615716082e-06
+  },
+  {
+    "plant": 3,
+    "cost": "energy",
+    "method": "D-Zero",
+    "J": 2.725218824781096,
+    "excess": 0.9199934899047386
+  },
+  {
+    "plant": 3,
+    "cost": "spatial",
+    "method": "D-FullTrue",
+    "J": 1.8831638625259801,
+    "excess": 0.0
+  },
+  {
+    "plant": 3,
+    "cost": "spatial",
+    "method": "D-PhysicsID",
+    "J": 1.8831638625259806,
+    "excess": 2.3582080066807566e-16
+  },
+  {
+    "plant": 3,
+    "cost": "spatial",
+    "method": "D-FullID",
+    "J": 1.88316386252598,
+    "excess": -1.1791040033403783e-16
+  },
+  {
+    "plant": 3,
+    "cost": "spatial",
+    "method": "D-LowFreq",
+    "J": 1.8832356648439343,
+    "excess": 3.812855555645393e-05
+  },
+  {
+    "plant": 3,
+    "cost": "spatial",
+    "method": "D-POD",
+    "J": 1.8839019075146286,
+    "excess": 0.0003919175613632017
+  },
+  {
+    "plant": 3,
+    "cost": "spatial",
+    "method": "D-Balanced",
+    "J": 1.8832143487297568,
+    "excess": 2.6809246280331032e-05
+  },
+  {
+    "plant": 3,
+    "cost": "spatial",
+    "method": "D-ReducedPrediction",
+    "J": 1.8832356648439343,
+    "excess": 3.812855555645393e-05
+  },
+  {
+    "plant": 3,
+    "cost": "spatial",
+    "method": "D-Zero",
+    "J": 6.194122869585767,
+    "excess": 2.2892107759955027
+  }
+]

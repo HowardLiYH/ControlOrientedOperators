@@ -1,0 +1,13 @@
+test_cross_time_terms_and_budget (test_numerics.NumericalTests.test_cross_time_terms_and_budget) ... ok
+test_lqr_stacked_optimization (test_numerics.NumericalTests.test_lqr_stacked_optimization) ... ok
+test_modal_sign_phase_damping_and_forcing (test_numerics.NumericalTests.test_modal_sign_phase_damping_and_forcing) ... ok
+test_no_mutation_eval_isolation_and_continuation (test_numerics.NumericalTests.test_no_mutation_eval_isolation_and_continuation) ... ok
+test_ols_singular_and_noisy (test_numerics.NumericalTests.test_ols_singular_and_noisy) ... ok
+test_parseval_fft_mean_and_actuator (test_numerics.NumericalTests.test_parseval_fft_mean_and_actuator) ... ok
+test_performance_identity_and_exact_quadrature (test_numerics.NumericalTests.test_performance_identity_and_exact_quadrature) ... ok
+test_reduction_coordinates_gramians_and_unstable_rejection (test_numerics.NumericalTests.test_reduction_coordinates_gramians_and_unstable_rejection) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.037s
+
+OK

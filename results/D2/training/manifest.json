@@ -1,0 +1,38 @@
+[
+  {
+    "plant": 0,
+    "seed": 410101,
+    "transitions": 200,
+    "sha256": "df48f13089bd54e994145c6299450adf6ac8ea598470ee1d76e5c4b0f89cb1fb",
+    "numeric_data_bytes": 104000,
+    "segment_metadata_bytes": 1600,
+    "full_reference_steps": 200
+  },
+  {
+    "plant": 1,
+    "seed": 410102,
+    "transitions": 200,
+    "sha256": "5ed0b744fc14a7e6c3a652c9824a10b9ecf7ec1e79e4a1654057a0ba8ede3cc9",
+    "numeric_data_bytes": 104000,
+    "segment_metadata_bytes": 1600,
+    "full_reference_steps": 200
+  },
+  {
+    "plant": 2,
+    "seed": 410103,
+    "transitions": 200,
+    "sha256": "219fe7c7d7d094bfbcefefc86b7b14bd8f85d1ef53524a22aca9ad058442173a",
+    "numeric_data_bytes": 104000,
+    "segment_metadata_bytes": 1600,
+    "full_reference_steps": 200
+  },
+  {
+    "plant": 3,
+    "seed": 410104,
+    "transitions": 200,
+    "sha256": "7f962b0dde3b39e867177fa42e89404db677a98eae118d6ef8db3680b5f9b1c8",
+    "numeric_data_bytes": 104000,
+    "segment_metadata_bytes": 1600,
+    "full_reference_steps": 200
+  }
+]

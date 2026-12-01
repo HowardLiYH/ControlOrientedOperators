@@ -1,0 +1,5 @@
+{
+  "status": "BLOCKED",
+  "reason": "No module named 'gymnasium'",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/yuhaoli/Documents/ChatGPT/Research/ControlOrientedOperators/scripts/external_controlgym.py\", line 14, in <module>\n    import controlgym\n  File \"/Users/yuhaoli/Documents/ChatGPT/Research/ControlOrientedOperators/.cache/controlgym/controlgym/__init__.py\", line 1, in <module>\n    from controlgym.envs import make\n  File \"/Users/yuhaoli/Documents/ChatGPT/Research/ControlOrientedOperators/.cache/controlgym/controlgym/envs/__init__.py\", line 1, in <module>\n    from controlgym.envs.linear_control import LinearControlEnv\n  File \"/Users/yuhaoli/Documents/ChatGPT/Research/ControlOrientedOperators/.cache/controlgym/controlgym/envs/linear_control.py\", line 2, in <module>\n    import gymnasium\nModuleNotFoundError: No module named 'gymnasium'\n"
+}

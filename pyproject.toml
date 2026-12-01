@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "control-oriented-operators-feasibility"
+version = "0.1.0"
+description = "D0-D2 classical feasibility evidence; no candidate algorithm"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "matplotlib", "threadpoolctl"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

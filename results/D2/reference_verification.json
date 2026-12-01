@@ -1,0 +1,390 @@
+{
+  "status": "PASS",
+  "failures": [],
+  "rows": [
+    {
+      "kind": "finite_difference",
+      "c": 0.5,
+      "nu": 0.02,
+      "grid": 64,
+      "relative_error": 0.0012827354128401565,
+      "nfev": 26
+    },
+    {
+      "kind": "finite_difference",
+      "c": 0.5,
+      "nu": 0.02,
+      "grid": 128,
+      "relative_error": 0.00032212760528112715,
+      "nfev": 26
+    },
+    {
+      "kind": "finite_difference",
+      "c": 0.5,
+      "nu": 0.02,
+      "grid": 256,
+      "relative_error": 8.062236860077759e-05,
+      "nfev": 26
+    },
+    {
+      "kind": "finite_difference",
+      "c": 0.5,
+      "nu": 0.02,
+      "grid": 512,
+      "relative_error": 2.0161249894334713e-05,
+      "nfev": 266
+    },
+    {
+      "kind": "time_refinement",
+      "c": 0.5,
+      "nu": 0.02,
+      "grid": 512,
+      "relative_error": 1.9883801192894855e-11
+    },
+    {
+      "kind": "finite_difference",
+      "c": -1.5,
+      "nu": 0.1,
+      "grid": 64,
+      "relative_error": 0.0032408783625440915,
+      "nfev": 50
+    },
+    {
+      "kind": "finite_difference",
+      "c": -1.5,
+      "nu": 0.1,
+      "grid": 128,
+      "relative_error": 0.0008129100800944322,
+      "nfev": 50
+    },
+    {
+      "kind": "finite_difference",
+      "c": -1.5,
+      "nu": 0.1,
+      "grid": 256,
+      "relative_error": 0.00020339490863860083,
+      "nfev": 338
+    },
+    {
+      "kind": "finite_difference",
+      "c": -1.5,
+      "nu": 0.1,
+      "grid": 512,
+      "relative_error": 5.085917662867297e-05,
+      "nfev": 1046
+    },
+    {
+      "kind": "time_refinement",
+      "c": -1.5,
+      "nu": 0.1,
+      "grid": 512,
+      "relative_error": 4.071544472540192e-13
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 0.5,
+      "nu": 0.02,
+      "cost": "energy",
+      "pairs": 16,
+      "value": 2.812842404744293,
+      "planning_cpu": 0.0008029999999999982
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 0.5,
+      "nu": 0.02,
+      "cost": "energy",
+      "pairs": 32,
+      "value": 2.817799352219633,
+      "planning_cpu": 0.0012909999999999866
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 0.5,
+      "nu": 0.02,
+      "cost": "energy",
+      "pairs": 64,
+      "value": 2.819385492007463,
+      "planning_cpu": 0.0038189999999999613
+    },
+    {
+      "kind": "tail",
+      "c": 0.5,
+      "nu": 0.02,
+      "cost": "energy",
+      "relative_M16_M64": 0.0023207494263265674,
+      "expected_infinite_cost_tail_lower": 0.008092339029599624,
+      "expected_infinite_cost_tail_upper": 0.008093339029599623,
+      "relative_infinite_tail_bound": 0.002877281363488035,
+      "initial_L2_energy_tail_16_to_32": 0.059513047544277796
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 0.5,
+      "nu": 0.02,
+      "cost": "spatial",
+      "pairs": 16,
+      "value": 3.1766179824908214,
+      "planning_cpu": 0.0007409999999999917
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 0.5,
+      "nu": 0.02,
+      "cost": "spatial",
+      "pairs": 32,
+      "value": 3.1815749299661613,
+      "planning_cpu": 0.0012840000000000074
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 0.5,
+      "nu": 0.02,
+      "cost": "spatial",
+      "pairs": 64,
+      "value": 3.1831610697539916,
+      "planning_cpu": 0.0038970000000000393
+    },
+    {
+      "kind": "tail",
+      "c": 0.5,
+      "nu": 0.02,
+      "cost": "spatial",
+      "relative_M16_M64": 0.002055531316131574,
+      "expected_infinite_cost_tail_lower": 0.008092339029599624,
+      "expected_infinite_cost_tail_upper": 0.008093339029599623,
+      "relative_infinite_tail_bound": 0.0025477848057932186,
+      "initial_L2_energy_tail_16_to_32": 0.059513047544277796
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 0.5,
+      "nu": 0.1,
+      "cost": "energy",
+      "pairs": 16,
+      "value": 1.7959991183994812,
+      "planning_cpu": 0.0007030000000000092
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 0.5,
+      "nu": 0.1,
+      "cost": "energy",
+      "pairs": 32,
+      "value": 1.7990265435583885,
+      "planning_cpu": 0.0011860000000000204
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 0.5,
+      "nu": 0.1,
+      "cost": "energy",
+      "pairs": 64,
+      "value": 1.8005520248496187,
+      "planning_cpu": 0.003674999999999984
+    },
+    {
+      "kind": "tail",
+      "c": 0.5,
+      "nu": 0.1,
+      "cost": "energy",
+      "relative_M16_M64": 0.0025286169948451017,
+      "expected_infinite_cost_tail_lower": 0.006102138809594797,
+      "expected_infinite_cost_tail_upper": 0.006103138809594797,
+      "relative_infinite_tail_bound": 0.003398185860488427,
+      "initial_L2_energy_tail_16_to_32": 0.059513047544277796
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 0.5,
+      "nu": 0.1,
+      "cost": "spatial",
+      "pairs": 16,
+      "value": 2.1134133203101255,
+      "planning_cpu": 0.0006989999999999497
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 0.5,
+      "nu": 0.1,
+      "cost": "spatial",
+      "pairs": 32,
+      "value": 2.1164407454690326,
+      "planning_cpu": 0.0012829999999999786
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 0.5,
+      "nu": 0.1,
+      "cost": "spatial",
+      "pairs": 64,
+      "value": 2.117966226760263,
+      "planning_cpu": 0.003632000000000024
+    },
+    {
+      "kind": "tail",
+      "c": 0.5,
+      "nu": 0.1,
+      "cost": "spatial",
+      "relative_M16_M64": 0.0021496596086434472,
+      "expected_infinite_cost_tail_lower": 0.006102138809594797,
+      "expected_infinite_cost_tail_upper": 0.006103138809594797,
+      "relative_infinite_tail_bound": 0.0028878112723824474,
+      "initial_L2_energy_tail_16_to_32": 0.059513047544277796
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 1.5,
+      "nu": 0.02,
+      "cost": "energy",
+      "pairs": 16,
+      "value": 2.289879445387607,
+      "planning_cpu": 0.0006999999999999784
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 1.5,
+      "nu": 0.02,
+      "cost": "energy",
+      "pairs": 32,
+      "value": 2.2948363928629476,
+      "planning_cpu": 0.0011950000000000016
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 1.5,
+      "nu": 0.02,
+      "cost": "energy",
+      "pairs": 64,
+      "value": 2.2964225326507774,
+      "planning_cpu": 0.003772000000000053
+    },
+    {
+      "kind": "tail",
+      "c": 1.5,
+      "nu": 0.02,
+      "cost": "energy",
+      "relative_M16_M64": 0.0028492523349428734,
+      "expected_infinite_cost_tail_lower": 0.008092339029599624,
+      "expected_infinite_cost_tail_upper": 0.008093339029599623,
+      "relative_infinite_tail_bound": 0.00353439524770688,
+      "initial_L2_energy_tail_16_to_32": 0.059513047544277796
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 1.5,
+      "nu": 0.02,
+      "cost": "spatial",
+      "pairs": 16,
+      "value": 2.845347195792507,
+      "planning_cpu": 0.0007000000000000339
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 1.5,
+      "nu": 0.02,
+      "cost": "spatial",
+      "pairs": 32,
+      "value": 2.8503041432678478,
+      "planning_cpu": 0.0012930000000000441
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 1.5,
+      "nu": 0.02,
+      "cost": "spatial",
+      "pairs": 64,
+      "value": 2.8518902830556776,
+      "planning_cpu": 0.0037000000000000366
+    },
+    {
+      "kind": "tail",
+      "c": 1.5,
+      "nu": 0.02,
+      "cost": "spatial",
+      "relative_M16_M64": 0.0022942983823907906,
+      "expected_infinite_cost_tail_lower": 0.008092339029599624,
+      "expected_infinite_cost_tail_upper": 0.008093339029599623,
+      "relative_infinite_tail_bound": 0.0028444117616182184,
+      "initial_L2_energy_tail_16_to_32": 0.059513047544277796
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 1.5,
+      "nu": 0.1,
+      "cost": "energy",
+      "pairs": 16,
+      "value": 1.4193896172618328,
+      "planning_cpu": 0.0009469999999999756
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 1.5,
+      "nu": 0.1,
+      "cost": "energy",
+      "pairs": 32,
+      "value": 1.4224170424207399,
+      "planning_cpu": 0.0016390000000000016
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 1.5,
+      "nu": 0.1,
+      "cost": "energy",
+      "pairs": 64,
+      "value": 1.42394252371197,
+      "planning_cpu": 0.0040200000000000236
+    },
+    {
+      "kind": "tail",
+      "c": 1.5,
+      "nu": 0.1,
+      "cost": "energy",
+      "relative_M16_M64": 0.003197394820591951,
+      "expected_infinite_cost_tail_lower": 0.006102138809594797,
+      "expected_infinite_cost_tail_upper": 0.006103138809594797,
+      "relative_infinite_tail_bound": 0.004299833347638867,
+      "initial_L2_energy_tail_16_to_32": 0.059513047544277796
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 1.5,
+      "nu": 0.1,
+      "cost": "spatial",
+      "pairs": 16,
+      "value": 1.8831638625259801,
+      "planning_cpu": 0.0007979999999999654
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 1.5,
+      "nu": 0.1,
+      "cost": "spatial",
+      "pairs": 32,
+      "value": 1.8861912876848876,
+      "planning_cpu": 0.001556999999999975
+    },
+    {
+      "kind": "spectral_cost",
+      "c": 1.5,
+      "nu": 0.1,
+      "cost": "spatial",
+      "pairs": 64,
+      "value": 1.8877167689761178,
+      "planning_cpu": 0.004402000000000017
+    },
+    {
+      "kind": "tail",
+      "c": 1.5,
+      "nu": 0.1,
+      "cost": "spatial",
+      "relative_M16_M64": 0.002411858878918148,
+      "expected_infinite_cost_tail_lower": 0.006102138809594797,
+      "expected_infinite_cost_tail_upper": 0.006103138809594797,
+      "relative_infinite_tail_bound": 0.003240896308093103,
+      "initial_L2_energy_tail_16_to_32": 0.059513047544277796
+    }
+  ],
+  "cpu_seconds": 0.14028099999999996,
+  "note": "Numerical verification, not independent validation; four fixed design points; no fitting performed"
+}

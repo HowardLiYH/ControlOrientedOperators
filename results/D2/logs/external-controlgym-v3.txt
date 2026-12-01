@@ -1,0 +1,227 @@
+{
+  "status": "COMPLETE_DEVELOPMENT_INTERFACE_CHECK",
+  "source_commit": "86f4d02680c1c5f20e1f6b3a846b5ed57cbc3852",
+  "rows": [
+    {
+      "reset": 0,
+      "seed": 410291,
+      "method": "FullTrue",
+      "cost": 6.914756129258532,
+      "effort": 0.816765036450843
+    },
+    {
+      "reset": 0,
+      "seed": 410291,
+      "method": "FullID",
+      "cost": 6.914756129258532,
+      "effort": 0.8167650364508442
+    },
+    {
+      "reset": 0,
+      "seed": 410291,
+      "method": "POD8",
+      "cost": 7.03191854113579,
+      "effort": 0.911001171227192
+    },
+    {
+      "reset": 0,
+      "seed": 410291,
+      "method": "Zero",
+      "cost": 116.57756948677871,
+      "effort": 0.0
+    },
+    {
+      "reset": 1,
+      "seed": 410292,
+      "method": "FullTrue",
+      "cost": 6.2667638995587485,
+      "effort": 0.7281274674955457
+    },
+    {
+      "reset": 1,
+      "seed": 410292,
+      "method": "FullID",
+      "cost": 6.2667638995587485,
+      "effort": 0.7281274674955471
+    },
+    {
+      "reset": 1,
+      "seed": 410292,
+      "method": "POD8",
+      "cost": 6.371955370421935,
+      "effort": 0.8073913205475474
+    },
+    {
+      "reset": 1,
+      "seed": 410292,
+      "method": "Zero",
+      "cost": 101.28301917914487,
+      "effort": 0.0
+    },
+    {
+      "reset": 2,
+      "seed": 410293,
+      "method": "FullTrue",
+      "cost": 4.983969453081233,
+      "effort": 0.5728423183139228
+    },
+    {
+      "reset": 2,
+      "seed": 410293,
+      "method": "FullID",
+      "cost": 4.983969453081233,
+      "effort": 0.5728423183139241
+    },
+    {
+      "reset": 2,
+      "seed": 410293,
+      "method": "POD8",
+      "cost": 5.067013612343643,
+      "effort": 0.6324875075866218
+    },
+    {
+      "reset": 2,
+      "seed": 410293,
+      "method": "Zero",
+      "cost": 78.4720708467699,
+      "effort": 0.0
+    },
+    {
+      "reset": 3,
+      "seed": 410294,
+      "method": "FullTrue",
+      "cost": 4.35896926523147,
+      "effort": 0.49945187575415545
+    },
+    {
+      "reset": 3,
+      "seed": 410294,
+      "method": "FullID",
+      "cost": 4.358969265231468,
+      "effort": 0.4994518757541565
+    },
+    {
+      "reset": 3,
+      "seed": 410294,
+      "method": "POD8",
+      "cost": 4.4314368912751085,
+      "effort": 0.5507600396048429
+    },
+    {
+      "reset": 3,
+      "seed": 410294,
+      "method": "Zero",
+      "cost": 68.13494471749522,
+      "effort": 0.0
+    }
+  ],
+  "environment": {
+    "n_state": 32,
+    "n_action": 8,
+    "n_observation": 32,
+    "c": 0.1,
+    "nu": 0.002,
+    "reaction": 0.1,
+    "dt": 0.1,
+    "state_spectral_radius": 1.010050167084169,
+    "input_type": "native discrete additive kick, B2=control_sup",
+    "observations": "step returns old observation; new full state in info[state]",
+    "Q": "I",
+    "R": "I",
+    "Qf": "zero",
+    "boundary": "periodic FFT",
+    "cost_units": "native grid sum, no dx or dt multiplier"
+  },
+  "verification": {
+    "transition_residual": 0.0,
+    "reward_residual": 0.0,
+    "old_observation_residual": 0.0,
+    "modal_relative_error": 1.286429255171881e-14,
+    "reset_determinism": true
+  },
+  "profile_cpu": 0.0022560000000000358,
+  "projected_remaining": 30.0,
+  "full_model_fit": {
+    "rank": 40,
+    "design_columns": 40,
+    "singular_values": [
+      42.42332848651476,
+      31.128792631050512,
+      29.761651347787062,
+      26.726205551669505,
+      22.33724312269729,
+      19.45886792264705,
+      16.727329799018012,
+      14.784432407603655,
+      9.56938875804965,
+      9.384749861953813,
+      9.21766291645341,
+      8.709422310080484,
+      8.484871081724526,
+      8.218620377795876,
+      7.99936314455651,
+      7.614324238575265,
+      7.338272575290354,
+      7.078122936673284,
+      6.648565209807901,
+      6.253652341722539,
+      5.962345381770127,
+      5.536762158266252,
+      5.020310971776546,
+      4.76991968050025,
+      2.1901630134154226,
+      1.8676870495178588,
+      1.8123803816859312,
+      1.6785350881901708,
+      1.3841749528934724,
+      1.2552761333952376,
+      1.101629357335427,
+      0.9341566826081125,
+      0.6503374587468294,
+      0.4954586135249314,
+      0.4646200457084821,
+      0.2225645774333414,
+      0.21422780297692456,
+      0.18418776512614418,
+      0.09300116215129205,
+      0.07494563415993266
+    ],
+    "residual_sq": 2.3182902956210282e-26
+  },
+  "pod_fit": {
+    "rank": 16,
+    "design_columns": 16,
+    "singular_values": [
+      42.42332652001446,
+      31.128790853029948,
+      29.761641913580156,
+      26.726176499985066,
+      22.337188118789395,
+      19.458803683381237,
+      16.7267205281693,
+      14.782524160466213,
+      8.938449403295465,
+      8.663753993394874,
+      8.362889280037434,
+      8.296166762155728,
+      7.80901031872381,
+      7.368567484792407,
+      7.083697259454732,
+      6.20548009390808
+    ],
+    "residual_sq": 9.297413746273858
+  },
+  "full_A_relative_error": 3.719853491479133e-14,
+  "full_B_relative_error": 2.0834662793808726e-15,
+  "full_fit_cpu": 0.00045199999999989693,
+  "pod_fit_cpu": 0.0003340000000000565,
+  "full_planning_cpu": 0.0007770000000000277,
+  "pod_planning_cpu": 0.0004269999999999552,
+  "full_model_parameters": 1280,
+  "full_model_and_gain_bytes": 71680,
+  "pod_model_basis_gain_bytes": 18432,
+  "data_bytes": 115200,
+  "training_steps": 200,
+  "evaluation_steps": 480,
+  "note": "Custom noise-free full-state development check, not official benchmark scoring or independent confirmation."
+}

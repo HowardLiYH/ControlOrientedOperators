@@ -1,0 +1,5 @@
+{
+  "artifacts": 50,
+  "archive_bytes": 33286179,
+  "numeric_bytes_in_archives": 34821760
+}

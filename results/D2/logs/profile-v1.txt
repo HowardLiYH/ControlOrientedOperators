@@ -1,0 +1,12 @@
+{
+  "fixture_cpu": 0.03468399999999999,
+  "repetitions": 20,
+  "unit_cpu": 0.0017341999999999995,
+  "projected_remaining_cpu": 120.0,
+  "prior_charged_cpu": 120.72091300000001,
+  "gate_lhs": 660.7555970000001,
+  "cap": 1800,
+  "threadpools": [],
+  "scratch_conservative_bytes": 33554432,
+  "status": "PASS"
+}

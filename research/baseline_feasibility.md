@@ -1,0 +1,83 @@
+# Baseline feasibility — development only
+
+All costs below are evaluated on the true full 32-state plant. Four fixed design
+points and two fixed costs are not independent random population replications.
+No candidate, tuning sweep or confirmatory experiment was run.
+
+| Plant (c,nu) | Cost | Oracle / PhysicsID | FullID | LowFreq | POD | Balanced | Zero |
+|---|---|---:|---:|---:|---:|---:|---:|
+| (0.5,0.02) | energy | 2.812842404744 | 2.812842404744 | 2.813303590113 | 2.814884618436 | 2.813102118565 | 3.940929753287 |
+| (0.5,0.02) | spatial | 3.176617982491 | 3.176617982491 | 3.177648300041 | 3.179253764240 | 3.177244303970 | 8.106706875080 |
+| (0.5,0.1) | energy | 1.795999118399 | 1.795999118399 | 1.796005783702 | 1.797813421340 | 1.796005257148 | 2.725218824781 |
+| (0.5,0.1) | spatial | 2.113413320310 | 2.113413320310 | 2.113514579158 | 2.116000957235 | 2.113465617760 | 6.194122869586 |
+| (1.5,0.02) | energy | 2.289879445388 | 2.289879445388 | 2.291045706971 | 2.291477322664 | 2.290896352598 | 3.940929753287 |
+| (1.5,0.02) | spatial | 2.845347195793 | 2.845347195793 | 2.846643463306 | 2.847145880381 | 2.846489654747 | 8.106706875080 |
+| (1.5,0.1) | energy | 1.419389617262 | 1.419389617262 | 1.419401093016 | 1.419695178910 | 1.419396087175 | 2.725218824781 |
+| (1.5,0.1) | spatial | 1.883163862526 | 1.883163862526 | 1.883235664844 | 1.883901907515 | 1.883214348730 | 6.194122869586 |
+
+PhysicsID matches the displayed oracle values to numerical precision; all
+unrounded values, including negative roundoff excesses, remain in summary.json.
+D-ReducedPrediction is exactly D-LowFreq, so it is not independent evidence.
+
+| Method | Worst normalized excess | Fit CPU range (ms) | Planning CPU range (ms) | Actual model+basis+gains (bytes) |
+|---|---:|---:|---:|---:|
+| D-PhysicsID | 2.358208007e-16 | 4.103–7.038 | 0.687–0.782 | 16144 |
+| D-FullID | 3.878712574e-16 | 0.360–0.453 | 0.679–0.744 | 16128 |
+| D-LowFreq | 0.0005093113465 | 0.071–0.083 | 0.503–0.566 | 4544 |
+| D-POD | 0.001224387535 | 0.283–0.639 | 0.500–0.522 | 4544 |
+| D-Balanced | 0.0004440876625 | 0.606–0.905 | 0.464–0.493 | 6592 |
+
+Balanced fit CPU excludes its separately counted FullID teacher; see the fit
+manifest for per-case teacher CPU and storage. Fit work shared across the two
+costs is charged once in the process ledger, not twice from duplicated metadata.
+Synthesis timings are single small solves on this machine, with substantial
+interpreter/measurement overhead; they are not a portable speedup benchmark.
+
+## Interpretation
+
+Positive: exact dynamics, identification, reduction and lifted evaluation are
+numerically feasible. Control helps substantially relative to zero input.
+Mixed: POD has optimal training energy projection but slightly worse control
+than spectral/balanced methods here; prediction and cost rankings differ.
+Negative for the research premise: PhysicsID and FullID are effectively oracle,
+all classical reduced methods fall well inside .05 excess, and full planning
+is below one millisecond. No application-specific reduction necessity survives.
+
+No D3/D4 proposal is prepared because the specified prerequisite did not survive.
+The broad claim that control relevance can differ from energy is not disproved;
+the need for a new method on this contract is not supported.
+
+## Numerical resolution
+
+Central-difference MOL uses an independent DOP853 integration. Finest errors:
+[2.0161249894334713e-05, 5.085917662867297e-05].
+Maximum M16-to-M64 expected-cost change: 0.0031973948.
+Maximum infinite omitted-tail bound relative to J16: 0.0042998333.
+The initial field tail is nonzero; the report makes a cost-resolution claim
+under the declared law, not uniform field accuracy or an arbitrary-PDE theorem.
+
+## External development
+
+Native ControlGym CDR: different domain, mean/reaction, eight discrete kick
+actuators and native grid-sum stage costs; no terminal cost. FullID matches
+FullTrue across four native resets. POD8 has a modest remaining gap, but
+full identification/planning are still cheap. No new method has been tested.
+
+| Reset | FullTrue | FullID | POD8 | Zero | POD normalized excess |
+|---|---:|---:|---:|---:|---:|
+| 0 | 6.914756129259 | 6.914756129259 | 7.031918541136 | 116.577569486779 | 0.016943824 |
+| 1 | 6.266763899559 | 6.266763899559 | 6.371955370422 | 101.283019179145 | 0.016785613 |
+| 2 | 4.983969453081 | 4.983969453081 | 5.067013612344 | 78.472070846770 | 0.016662253 |
+| 3 | 4.358969265231 | 4.358969265231 | 4.431436891275 | 68.134944717495 | 0.016624945 |
+
+This checks an independently maintained implementation, not generalization
+of a candidate or official leaderboard performance. Noise-free full-state
+access and one external parameter setting limit the conclusion.
+
+## Artifacts
+
+Raw units: results/D2/raw.csv; full trajectories/actions: trajectories.npz;
+exact expected outcomes: baseline_summary.csv and summary.json; fitted models
+and their parameter-call traces: fits/; external raw/native traces: external/.
+All figures are generated by scripts/analyze.py from these artifacts or
+explicitly labeled analytic formulas. No favorable run was selected.

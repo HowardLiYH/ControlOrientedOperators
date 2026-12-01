@@ -1,0 +1,4694 @@
+[
+  {
+    "name": "plant0_energy_D-PhysicsID",
+    "plant": "plant0",
+    "cost": "energy",
+    "method": "D-PhysicsID",
+    "dimension": 32,
+    "fitted_scalar_parameters": 2,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.0070380000000000165,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0007820000000000049,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 8464,
+    "basis_array_bytes": 0,
+    "gain_bytes": 7680,
+    "persistent_numeric_bytes": 16144,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 0,
+    "projection_multiply_adds_per_action": 0,
+    "fit_details": {
+      "parameters": [
+        0.5,
+        0.020000000000000004
+      ],
+      "success": true,
+      "message": "`gtol` termination condition is satisfied.",
+      "nfev": 8,
+      "actual_residual_calls": 24,
+      "cost": 4.971399959406956e-31,
+      "optimality": 5.164517621177901e-17,
+      "trace": [
+        {
+          "theta": [
+            1.0,
+            0.06
+          ],
+          "sse": 2.2858208340068655
+        },
+        {
+          "theta": [
+            1.0000000149011612,
+            0.06
+          ],
+          "sse": 2.285820936906243
+        },
+        {
+          "theta": [
+            1.0,
+            0.06000001490116119
+          ],
+          "sse": 2.285821136670693
+        },
+        {
+          "theta": [
+            0.6469303429812361,
+            0.037864913627991284
+          ],
+          "sse": 0.2848791189329847
+        },
+        {
+          "theta": [
+            0.6469303578823973,
+            0.037864913627991284
+          ],
+          "sse": 0.28487915110001993
+        },
+        {
+          "theta": [
+            0.6469303429812361,
+            0.03786492852915248
+          ],
+          "sse": 0.2848793115504513
+        },
+        {
+          "theta": [
+            0.5226407804961136,
+            0.02611704675737541
+          ],
+          "sse": 0.019836345317438827
+        },
+        {
+          "theta": [
+            0.5226407953972748,
+            0.02611704675737541
+          ],
+          "sse": 0.01983635043905696
+        },
+        {
+          "theta": [
+            0.5226407804961136,
+            0.026117061658536604
+          ],
+          "sse": 0.01983642130150779
+        },
+        {
+          "theta": [
+            0.500584517376618,
+            0.02130843368808845
+          ],
+          "sse": 0.0007554932323318148
+        },
+        {
+          "theta": [
+            0.5005845322777792,
+            0.02130843368808845
+          ],
+          "sse": 0.0007554933663728831
+        },
+        {
+          "theta": [
+            0.500584517376618,
+            0.021308448589249643
+          ],
+          "sse": 0.0007555103063026463
+        },
+        {
+          "theta": [
+            0.4999985026969756,
+            0.020092331329066595
+          ],
+          "sse": 3.77928090918009e-06
+        },
+        {
+          "theta": [
+            0.4999985175981368,
+            0.020092331329066595
+          ],
+          "sse": 3.7792805663415927e-06
+        },
+        {
+          "theta": [
+            0.4999985026969756,
+            0.02009234623022779
+          ],
+          "sse": 3.780500488843043e-06
+        },
+        {
+          "theta": [
+            0.5000000003954801,
+            0.020000533478964216
+          ],
+          "sse": 1.262432506967521e-10
+        },
+        {
+          "theta": [
+            0.5000000152966413,
+            0.020000533478964216
+          ],
+          "sse": 1.262450566846118e-10
+        },
+        {
+          "theta": [
+            0.5000000003954801,
+            0.02000054838012541
+          ],
+          "sse": 1.3339419797376932e-10
+        },
+        {
+          "theta": [
+            0.4999999999999991,
+            0.020000000018001337
+          ],
+          "sse": 1.4374221148601197e-19
+        },
+        {
+          "theta": [
+            0.5000000149011603,
+            0.020000000018001337
+          ],
+          "sse": 1.715099120008477e-15
+        },
+        {
+          "theta": [
+            0.4999999999999991,
+            0.02000001491916253
+          ],
+          "sse": 9.87333678032379e-14
+        },
+        {
+          "theta": [
+            0.5,
+            0.020000000000000004
+          ],
+          "sse": 9.942799918813911e-31
+        },
+        {
+          "theta": [
+            0.5000000149011612,
+            0.020000000000000004
+          ],
+          "sse": 1.714955580451252e-15
+        },
+        {
+          "theta": [
+            0.5,
+            0.020000014901161198
+          ],
+          "sse": 9.849524992222704e-14
+        }
+      ]
+    },
+    "source_tape_sha256": "df48f13089bd54e994145c6299450adf6ac8ea598470ee1d76e5c4b0f89cb1fb",
+    "artifact_sha256": "8b8862ca517152f9c4855fb72dc9bc52edb3a2e27dfe7894b51467fa8e2f2eaa"
+  },
+  {
+    "name": "plant0_energy_D-FullID",
+    "plant": "plant0",
+    "cost": "energy",
+    "method": "D-FullID",
+    "dimension": 32,
+    "fitted_scalar_parameters": 96,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.0004529999999999812,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0007060000000000122,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 8448,
+    "basis_array_bytes": 0,
+    "gain_bytes": 7680,
+    "persistent_numeric_bytes": 16128,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 16,
+    "projection_multiply_adds_per_action": 0,
+    "fit_details": {
+      "block_fits": [
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            9.96166625284382,
+            8.079092250756954,
+            6.609368829627874
+          ],
+          "residual_sq": 4.832185541433124e-28
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.3239671609437,
+            7.777659011353968,
+            5.9709729671636875
+          ],
+          "residual_sq": 6.748069201403882e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.217760635001364,
+            5.70423683174849,
+            3.9835004380692602
+          ],
+          "residual_sq": 8.515891593857637e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.17970165450983,
+            2.995992594176146,
+            2.4227855730394956
+          ],
+          "residual_sq": 1.6745428678690672e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.17621960822409,
+            3.2202238354463106,
+            2.069883372857055
+          ],
+          "residual_sq": 9.746406309772336e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.175840892076948,
+            2.068659195062686,
+            1.522360022757437
+          ],
+          "residual_sq": 5.003431565984079e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.176307675540977,
+            1.9254998728519124,
+            1.639306514277673
+          ],
+          "residual_sq": 4.6589948212578035e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.17484698719286,
+            1.1677628410659788,
+            1.1349570765714434
+          ],
+          "residual_sq": 9.139206384558169e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.175957121961089,
+            1.225375197112858,
+            1.1059562626483368
+          ],
+          "residual_sq": 3.217974824579782e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.17557476856912,
+            1.0781677572235284,
+            0.9098818540761243
+          ],
+          "residual_sq": 1.154562034921079e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.175317604451802,
+            0.8804111110767102,
+            0.8453496897487356
+          ],
+          "residual_sq": 1.3865500503868976e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.17484431097277,
+            0.5988274615097166,
+            0.5457739690127155
+          ],
+          "residual_sq": 2.4361570078214083e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.174656410177711,
+            0.5954039836049159,
+            0.5509996517935167
+          ],
+          "residual_sq": 1.1049620271404924e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.174760382734409,
+            0.5385734463734435,
+            0.4224949150346499
+          ],
+          "residual_sq": 3.4183579229371607e-32
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.174719644837769,
+            0.5174147406102102,
+            0.43217877525731874
+          ],
+          "residual_sq": 1.490814870151988e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.174696390872292,
+            0.6470535629649313,
+            0.5457139269536306
+          ],
+          "residual_sq": 1.8731392252990876e-30
+        }
+      ]
+    },
+    "source_tape_sha256": "df48f13089bd54e994145c6299450adf6ac8ea598470ee1d76e5c4b0f89cb1fb",
+    "artifact_sha256": "dd6a40b36e68505d48e89eb8f251b941a90fd0fae81394fbacda2d0b0a69e5ca"
+  },
+  {
+    "name": "plant0_energy_D-LowFreq",
+    "plant": "plant0",
+    "cost": "energy",
+    "method": "D-LowFreq",
+    "dimension": 8,
+    "fitted_scalar_parameters": 72,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 8.299999999999974e-05,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0005199999999999927,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 2048,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 4544,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 1,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "rank": 9,
+      "design_columns": 9,
+      "singular_values": [
+        11.253266447927249,
+        8.144557476475624,
+        7.9392254105098585,
+        6.320332144756341,
+        5.7269238840904135,
+        4.886762243410824,
+        3.432450507445747,
+        1.9069995208223112,
+        1.6727466959135044
+      ],
+      "residual_sq": 1.7901476446975486e-28
+    },
+    "source_tape_sha256": "df48f13089bd54e994145c6299450adf6ac8ea598470ee1d76e5c4b0f89cb1fb",
+    "artifact_sha256": "bdfd9c94837a7c305836dc331cadb5a8b100579390f503c5c9b322f9713d94b9"
+  },
+  {
+    "name": "plant0_energy_D-POD",
+    "plant": "plant0",
+    "cost": "energy",
+    "method": "D-POD",
+    "dimension": 8,
+    "fitted_scalar_parameters": 72,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.0006390000000000007,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0005120000000000124,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 2048,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 4544,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 1,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "rank": 9,
+      "design_columns": 9,
+      "singular_values": [
+        11.312880503393517,
+        8.162953889771249,
+        7.998202212613299,
+        6.498936757787546,
+        5.843342277662284,
+        5.034460532968653,
+        3.6479352964154814,
+        3.042475935072108,
+        2.2111108185235278
+      ],
+      "residual_sq": 0.07599616084943121,
+      "snapshot_singular_values": [
+        11.240126511129029,
+        8.028012839280214,
+        6.542849791649466,
+        5.851847393995442,
+        5.0589161971452885,
+        3.64858556746176,
+        3.0489791197522744,
+        2.213223079412145,
+        2.1158626021201044,
+        1.8295183938776436,
+        1.6745508579784054,
+        1.5181549438146906,
+        1.4034638722901926,
+        1.2281200177054379,
+        1.025260715504404,
+        0.9171419844478754,
+        0.8495151716562461,
+        0.8336870323340401,
+        0.8055794460143308,
+        0.6459978004020599,
+        0.5879070595787889,
+        0.5648188738312163,
+        0.5281130894679248,
+        0.49655064009558486,
+        0.3749154529744851,
+        0.3694047032920767,
+        0.3203679316539655,
+        0.29947654833064513,
+        0.27486467734612874,
+        0.23621093696193024,
+        0.23244290796801215,
+        0.20141616934010437
+      ]
+    },
+    "source_tape_sha256": "df48f13089bd54e994145c6299450adf6ac8ea598470ee1d76e5c4b0f89cb1fb",
+    "artifact_sha256": "1c4b6caef5d37b3da466b54173e890d981b57d7bc28aee83a90dc330f1332610"
+  },
+  {
+    "name": "plant0_energy_D-Balanced",
+    "plant": "plant0",
+    "cost": "energy",
+    "method": "D-Balanced",
+    "dimension": 8,
+    "fitted_scalar_parameters": 0,
+    "full_teacher_parameters": 96,
+    "fit_cpu": 0.0009049999999999891,
+    "fit_reused_across_costs": false,
+    "planning_cpu": 0.00047399999999997444,
+    "teacher_fit_cpu": 0.0004529999999999812,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 4096,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 6592,
+    "teacher_dense_bytes": 8448,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 0,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "spectral_radius": 0.999000499833375,
+      "hankel_singular_values": [
+        3.644032276034592,
+        3.5011460499896425,
+        0.3685915399350144,
+        0.34015840036147593,
+        0.0775432523604585,
+        0.06864596663713242,
+        0.021107639420712938,
+        0.017895148281070406,
+        0.006299593813434727,
+        0.005112997280137641,
+        0.0018672549840816274,
+        0.0014620536956472877,
+        0.0004672727382615518,
+        0.0003575155504360024,
+        7.919982889061203e-05,
+        5.9429969351884903e-05
+      ],
+      "reachable_numerical_rank": 16,
+      "gramian_eigenvalues": [
+        -2.438697993439404e-20,
+        4.865985839530234e-47,
+        1.4491868123788464e-46,
+        1.0767476908556992e-42,
+        2.7826385793215036e-42,
+        2.9927361724623266e-41,
+        6.993167740060052e-41,
+        1.1450176347457202e-39,
+        2.3497750134934216e-39,
+        3.80342217768972e-38,
+        9.040683345493939e-38,
+        1.7387723976079915e-36,
+        4.561220944382886e-36,
+        8.214359627068927e-35,
+        2.8969380855742665e-34,
+        4.019667151472824e-33,
+        6.948250733163095e-09,
+        1.2217830925175051e-08,
+        2.1902176801283148e-07,
+        3.693909426760306e-07,
+        3.0898392271510854e-06,
+        4.995436808988249e-06,
+        2.824961400890537e-05,
+        4.30419018024399e-05,
+        0.00022005502526269648,
+        0.0003084479733134457,
+        0.001765843645558396,
+        0.002263176160408332,
+        0.01870306346714395,
+        0.02198433706053983,
+        0.4902834431820973,
+        0.53114409954477
+      ],
+      "biorthogonal_residual": 8.919831125196295e-15,
+      "reachability_residual": 1.4325357454634528e-16,
+      "observability_residual": 3.134110647527774e-17,
+      "reduced_spectral_radius": 0.9990004983617373
+    },
+    "source_tape_sha256": "df48f13089bd54e994145c6299450adf6ac8ea598470ee1d76e5c4b0f89cb1fb",
+    "artifact_sha256": "9b52cdea07d85651de7ec9e4c74dcd17b583214279fe828909d83550d994f371"
+  },
+  {
+    "name": "plant0_spatial_D-PhysicsID",
+    "plant": "plant0",
+    "cost": "spatial",
+    "method": "D-PhysicsID",
+    "dimension": 32,
+    "fitted_scalar_parameters": 2,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.0070380000000000165,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0006929999999999992,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 8464,
+    "basis_array_bytes": 0,
+    "gain_bytes": 7680,
+    "persistent_numeric_bytes": 16144,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 0,
+    "projection_multiply_adds_per_action": 0,
+    "fit_details": {
+      "parameters": [
+        0.5,
+        0.020000000000000004
+      ],
+      "success": true,
+      "message": "`gtol` termination condition is satisfied.",
+      "nfev": 8,
+      "actual_residual_calls": 24,
+      "cost": 4.971399959406956e-31,
+      "optimality": 5.164517621177901e-17,
+      "trace": [
+        {
+          "theta": [
+            1.0,
+            0.06
+          ],
+          "sse": 2.2858208340068655
+        },
+        {
+          "theta": [
+            1.0000000149011612,
+            0.06
+          ],
+          "sse": 2.285820936906243
+        },
+        {
+          "theta": [
+            1.0,
+            0.06000001490116119
+          ],
+          "sse": 2.285821136670693
+        },
+        {
+          "theta": [
+            0.6469303429812361,
+            0.037864913627991284
+          ],
+          "sse": 0.2848791189329847
+        },
+        {
+          "theta": [
+            0.6469303578823973,
+            0.037864913627991284
+          ],
+          "sse": 0.28487915110001993
+        },
+        {
+          "theta": [
+            0.6469303429812361,
+            0.03786492852915248
+          ],
+          "sse": 0.2848793115504513
+        },
+        {
+          "theta": [
+            0.5226407804961136,
+            0.02611704675737541
+          ],
+          "sse": 0.019836345317438827
+        },
+        {
+          "theta": [
+            0.5226407953972748,
+            0.02611704675737541
+          ],
+          "sse": 0.01983635043905696
+        },
+        {
+          "theta": [
+            0.5226407804961136,
+            0.026117061658536604
+          ],
+          "sse": 0.01983642130150779
+        },
+        {
+          "theta": [
+            0.500584517376618,
+            0.02130843368808845
+          ],
+          "sse": 0.0007554932323318148
+        },
+        {
+          "theta": [
+            0.5005845322777792,
+            0.02130843368808845
+          ],
+          "sse": 0.0007554933663728831
+        },
+        {
+          "theta": [
+            0.500584517376618,
+            0.021308448589249643
+          ],
+          "sse": 0.0007555103063026463
+        },
+        {
+          "theta": [
+            0.4999985026969756,
+            0.020092331329066595
+          ],
+          "sse": 3.77928090918009e-06
+        },
+        {
+          "theta": [
+            0.4999985175981368,
+            0.020092331329066595
+          ],
+          "sse": 3.7792805663415927e-06
+        },
+        {
+          "theta": [
+            0.4999985026969756,
+            0.02009234623022779
+          ],
+          "sse": 3.780500488843043e-06
+        },
+        {
+          "theta": [
+            0.5000000003954801,
+            0.020000533478964216
+          ],
+          "sse": 1.262432506967521e-10
+        },
+        {
+          "theta": [
+            0.5000000152966413,
+            0.020000533478964216
+          ],
+          "sse": 1.262450566846118e-10
+        },
+        {
+          "theta": [
+            0.5000000003954801,
+            0.02000054838012541
+          ],
+          "sse": 1.3339419797376932e-10
+        },
+        {
+          "theta": [
+            0.4999999999999991,
+            0.020000000018001337
+          ],
+          "sse": 1.4374221148601197e-19
+        },
+        {
+          "theta": [
+            0.5000000149011603,
+            0.020000000018001337
+          ],
+          "sse": 1.715099120008477e-15
+        },
+        {
+          "theta": [
+            0.4999999999999991,
+            0.02000001491916253
+          ],
+          "sse": 9.87333678032379e-14
+        },
+        {
+          "theta": [
+            0.5,
+            0.020000000000000004
+          ],
+          "sse": 9.942799918813911e-31
+        },
+        {
+          "theta": [
+            0.5000000149011612,
+            0.020000000000000004
+          ],
+          "sse": 1.714955580451252e-15
+        },
+        {
+          "theta": [
+            0.5,
+            0.020000014901161198
+          ],
+          "sse": 9.849524992222704e-14
+        }
+      ]
+    },
+    "source_tape_sha256": "df48f13089bd54e994145c6299450adf6ac8ea598470ee1d76e5c4b0f89cb1fb",
+    "artifact_sha256": "4af0802f02398da104eb5d46ebbc8223d7d45167e3697c12a790ab5130151b61"
+  },
+  {
+    "name": "plant0_spatial_D-FullID",
+    "plant": "plant0",
+    "cost": "spatial",
+    "method": "D-FullID",
+    "dimension": 32,
+    "fitted_scalar_parameters": 96,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.0004529999999999812,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0007439999999999947,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 8448,
+    "basis_array_bytes": 0,
+    "gain_bytes": 7680,
+    "persistent_numeric_bytes": 16128,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 16,
+    "projection_multiply_adds_per_action": 0,
+    "fit_details": {
+      "block_fits": [
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            9.96166625284382,
+            8.079092250756954,
+            6.609368829627874
+          ],
+          "residual_sq": 4.832185541433124e-28
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.3239671609437,
+            7.777659011353968,
+            5.9709729671636875
+          ],
+          "residual_sq": 6.748069201403882e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.217760635001364,
+            5.70423683174849,
+            3.9835004380692602
+          ],
+          "residual_sq": 8.515891593857637e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.17970165450983,
+            2.995992594176146,
+            2.4227855730394956
+          ],
+          "residual_sq": 1.6745428678690672e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.17621960822409,
+            3.2202238354463106,
+            2.069883372857055
+          ],
+          "residual_sq": 9.746406309772336e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.175840892076948,
+            2.068659195062686,
+            1.522360022757437
+          ],
+          "residual_sq": 5.003431565984079e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.176307675540977,
+            1.9254998728519124,
+            1.639306514277673
+          ],
+          "residual_sq": 4.6589948212578035e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.17484698719286,
+            1.1677628410659788,
+            1.1349570765714434
+          ],
+          "residual_sq": 9.139206384558169e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.175957121961089,
+            1.225375197112858,
+            1.1059562626483368
+          ],
+          "residual_sq": 3.217974824579782e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.17557476856912,
+            1.0781677572235284,
+            0.9098818540761243
+          ],
+          "residual_sq": 1.154562034921079e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.175317604451802,
+            0.8804111110767102,
+            0.8453496897487356
+          ],
+          "residual_sq": 1.3865500503868976e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.17484431097277,
+            0.5988274615097166,
+            0.5457739690127155
+          ],
+          "residual_sq": 2.4361570078214083e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.174656410177711,
+            0.5954039836049159,
+            0.5509996517935167
+          ],
+          "residual_sq": 1.1049620271404924e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.174760382734409,
+            0.5385734463734435,
+            0.4224949150346499
+          ],
+          "residual_sq": 3.4183579229371607e-32
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.174719644837769,
+            0.5174147406102102,
+            0.43217877525731874
+          ],
+          "residual_sq": 1.490814870151988e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.174696390872292,
+            0.6470535629649313,
+            0.5457139269536306
+          ],
+          "residual_sq": 1.8731392252990876e-30
+        }
+      ]
+    },
+    "source_tape_sha256": "df48f13089bd54e994145c6299450adf6ac8ea598470ee1d76e5c4b0f89cb1fb",
+    "artifact_sha256": "9ee8037dc3058fc55a4812ca6282bf159bd5eaee006c638e9a71eee0710fe5e0"
+  },
+  {
+    "name": "plant0_spatial_D-LowFreq",
+    "plant": "plant0",
+    "cost": "spatial",
+    "method": "D-LowFreq",
+    "dimension": 8,
+    "fitted_scalar_parameters": 72,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 8.299999999999974e-05,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0005660000000000109,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 2048,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 4544,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 1,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "rank": 9,
+      "design_columns": 9,
+      "singular_values": [
+        11.253266447927249,
+        8.144557476475624,
+        7.9392254105098585,
+        6.320332144756341,
+        5.7269238840904135,
+        4.886762243410824,
+        3.432450507445747,
+        1.9069995208223112,
+        1.6727466959135044
+      ],
+      "residual_sq": 1.7901476446975486e-28
+    },
+    "source_tape_sha256": "df48f13089bd54e994145c6299450adf6ac8ea598470ee1d76e5c4b0f89cb1fb",
+    "artifact_sha256": "324488fa4dd5308f7f5dced76fab19a85ee3d63cc1ad1865ea9a223d63e0c409"
+  },
+  {
+    "name": "plant0_spatial_D-POD",
+    "plant": "plant0",
+    "cost": "spatial",
+    "method": "D-POD",
+    "dimension": 8,
+    "fitted_scalar_parameters": 72,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.0006390000000000007,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0005169999999999897,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 2048,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 4544,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 1,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "rank": 9,
+      "design_columns": 9,
+      "singular_values": [
+        11.312880503393517,
+        8.162953889771249,
+        7.998202212613299,
+        6.498936757787546,
+        5.843342277662284,
+        5.034460532968653,
+        3.6479352964154814,
+        3.042475935072108,
+        2.2111108185235278
+      ],
+      "residual_sq": 0.07599616084943121,
+      "snapshot_singular_values": [
+        11.240126511129029,
+        8.028012839280214,
+        6.542849791649466,
+        5.851847393995442,
+        5.0589161971452885,
+        3.64858556746176,
+        3.0489791197522744,
+        2.213223079412145,
+        2.1158626021201044,
+        1.8295183938776436,
+        1.6745508579784054,
+        1.5181549438146906,
+        1.4034638722901926,
+        1.2281200177054379,
+        1.025260715504404,
+        0.9171419844478754,
+        0.8495151716562461,
+        0.8336870323340401,
+        0.8055794460143308,
+        0.6459978004020599,
+        0.5879070595787889,
+        0.5648188738312163,
+        0.5281130894679248,
+        0.49655064009558486,
+        0.3749154529744851,
+        0.3694047032920767,
+        0.3203679316539655,
+        0.29947654833064513,
+        0.27486467734612874,
+        0.23621093696193024,
+        0.23244290796801215,
+        0.20141616934010437
+      ]
+    },
+    "source_tape_sha256": "df48f13089bd54e994145c6299450adf6ac8ea598470ee1d76e5c4b0f89cb1fb",
+    "artifact_sha256": "5c70b133dd86c2d93c1c85ab1d6a424995247fdd7b830cd0df3d74a7a8cc0b12"
+  },
+  {
+    "name": "plant0_spatial_D-Balanced",
+    "plant": "plant0",
+    "cost": "spatial",
+    "method": "D-Balanced",
+    "dimension": 8,
+    "fitted_scalar_parameters": 0,
+    "full_teacher_parameters": 96,
+    "fit_cpu": 0.0006970000000000032,
+    "fit_reused_across_costs": false,
+    "planning_cpu": 0.0004929999999999934,
+    "teacher_fit_cpu": 0.0004529999999999812,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 4096,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 6592,
+    "teacher_dense_bytes": 8448,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 0,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "spectral_radius": 0.999000499833375,
+      "hankel_singular_values": [
+        5.834766857767288,
+        5.74544312489653,
+        0.40892979672282653,
+        0.38268760486769376,
+        0.07983380752416876,
+        0.07092732397014356,
+        0.021372319753699864,
+        0.018130573415977555,
+        0.006337022749871392,
+        0.005142969270268345,
+        0.001872199586654645,
+        0.0014662416633669005,
+        0.00046769212896494606,
+        0.0003579442479255021,
+        7.921323377624167e-05,
+        5.944543464645585e-05
+      ],
+      "reachable_numerical_rank": 16,
+      "gramian_eigenvalues": [
+        -2.438697993439404e-20,
+        4.865985839530234e-47,
+        1.4491868123788464e-46,
+        1.0767476908556992e-42,
+        2.7826385793215036e-42,
+        2.9927361724623266e-41,
+        6.993167740060052e-41,
+        1.1450176347457202e-39,
+        2.3497750134934216e-39,
+        3.80342217768972e-38,
+        9.040683345493939e-38,
+        1.7387723976079915e-36,
+        4.561220944382886e-36,
+        8.214359627068927e-35,
+        2.8969380855742665e-34,
+        4.019667151472824e-33,
+        6.948250733163095e-09,
+        1.2217830925175051e-08,
+        2.1902176801283148e-07,
+        3.693909426760306e-07,
+        3.0898392271510854e-06,
+        4.995436808988249e-06,
+        2.824961400890537e-05,
+        4.30419018024399e-05,
+        0.00022005502526269648,
+        0.0003084479733134457,
+        0.001765843645558396,
+        0.002263176160408332,
+        0.01870306346714395,
+        0.02198433706053983,
+        0.4902834431820973,
+        0.53114409954477
+      ],
+      "biorthogonal_residual": 4.5426770829741054e-15,
+      "reachability_residual": 1.4325357454634528e-16,
+      "observability_residual": 6.149051190605884e-17,
+      "reduced_spectral_radius": 0.9990004067022248
+    },
+    "source_tape_sha256": "df48f13089bd54e994145c6299450adf6ac8ea598470ee1d76e5c4b0f89cb1fb",
+    "artifact_sha256": "345b2af0c02eff27fd8b4b7aa747e62c90b1315806c6dfdbe22a10809794a688"
+  },
+  {
+    "name": "plant1_energy_D-PhysicsID",
+    "plant": "plant1",
+    "cost": "energy",
+    "method": "D-PhysicsID",
+    "dimension": 32,
+    "fitted_scalar_parameters": 2,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.0043279999999999985,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0006909999999999972,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 8464,
+    "basis_array_bytes": 0,
+    "gain_bytes": 7680,
+    "persistent_numeric_bytes": 16144,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 0,
+    "projection_multiply_adds_per_action": 0,
+    "fit_details": {
+      "parameters": [
+        0.49999999999999994,
+        0.09999999999999996
+      ],
+      "success": true,
+      "message": "`gtol` termination condition is satisfied.",
+      "nfev": 7,
+      "actual_residual_calls": 21,
+      "cost": 1.8176012151511932e-30,
+      "optimality": 5.428107220737384e-16,
+      "trace": [
+        {
+          "theta": [
+            1.0,
+            0.06
+          ],
+          "sse": 1.018717876785292
+        },
+        {
+          "theta": [
+            1.0000000149011612,
+            0.06
+          ],
+          "sse": 1.0187179291648731
+        },
+        {
+          "theta": [
+            1.0,
+            0.06000001490116119
+          ],
+          "sse": 1.0187177476252978
+        },
+        {
+          "theta": [
+            0.6787779152179269,
+            0.09203060361427431
+          ],
+          "sse": 0.11327744069046028
+        },
+        {
+          "theta": [
+            0.678777930119088,
+            0.09203060361427431
+          ],
+          "sse": 0.11327745877319728
+        },
+        {
+          "theta": [
+            0.6787779152179269,
+            0.09203061851543551
+          ],
+          "sse": 0.11327742070276735
+        },
+        {
+          "theta": [
+            0.538303465510384,
+            0.10000679419159472
+          ],
+          "sse": 0.0049374331729002945
+        },
+        {
+          "theta": [
+            0.5383034804115452,
+            0.10000679419159472
+          ],
+          "sse": 0.004937437014483598
+        },
+        {
+          "theta": [
+            0.538303465510384,
+            0.10000680909275592
+          ],
+          "sse": 0.004937433107921647
+        },
+        {
+          "theta": [
+            0.5025446662040343,
+            0.1000366688778303
+          ],
+          "sse": 2.1889015063528516e-05
+        },
+        {
+          "theta": [
+            0.5025446811051955,
+            0.1000366688778303
+          ],
+          "sse": 2.1889270272330886e-05
+        },
+        {
+          "theta": [
+            0.5025446662040343,
+            0.1000366837789915
+          ],
+          "sse": 2.1889094466931368e-05
+        },
+        {
+          "theta": [
+            0.5000127202008622,
+            0.10000017325348633
+          ],
+          "sse": 5.4671664832187e-10
+        },
+        {
+          "theta": [
+            0.5000127351020234,
+            0.10000017325348633
+          ],
+          "sse": 5.479931724321625e-10
+        },
+        {
+          "theta": [
+            0.5000127202008622,
+            0.10000018815464752
+          ],
+          "sse": 5.471096796941909e-10
+        },
+        {
+          "theta": [
+            0.5000000003211754,
+            0.10000000000430645
+          ],
+          "sse": 3.4850221687898163e-19
+        },
+        {
+          "theta": [
+            0.5000000152223366,
+            0.10000000000430645
+          ],
+          "sse": 7.798195515775976e-16
+        },
+        {
+          "theta": [
+            0.5000000003211754,
+            0.10000001490546764
+          ],
+          "sse": 1.621510854387842e-14
+        },
+        {
+          "theta": [
+            0.49999999999999994,
+            0.09999999999999996
+          ],
+          "sse": 3.635202430302387e-30
+        },
+        {
+          "theta": [
+            0.5000000149011612,
+            0.09999999999999996
+          ],
+          "sse": 7.472586475334208e-16
+        },
+        {
+          "theta": [
+            0.49999999999999994,
+            0.10000001490116116
+          ],
+          "sse": 1.6205393194571808e-14
+        }
+      ]
+    },
+    "source_tape_sha256": "5ed0b744fc14a7e6c3a652c9824a10b9ecf7ec1e79e4a1654057a0ba8ede3cc9",
+    "artifact_sha256": "62b6df8db6995cde9daf3482b2d523ce570a05da9e253428f7b41f6f91f67d36"
+  },
+  {
+    "name": "plant1_energy_D-FullID",
+    "plant": "plant1",
+    "cost": "energy",
+    "method": "D-FullID",
+    "dimension": 32,
+    "fitted_scalar_parameters": 96,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.0003680000000000072,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0006919999999999982,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 8448,
+    "basis_array_bytes": 0,
+    "gain_bytes": 7680,
+    "persistent_numeric_bytes": 16128,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 16,
+    "projection_multiply_adds_per_action": 0,
+    "fit_details": {
+      "block_fits": [
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            12.382933424329044,
+            12.29351391625369,
+            8.031144199498012
+          ],
+          "residual_sq": 1.2386155621690702e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.08340121741168,
+            6.657010455144224,
+            5.32433968927835
+          ],
+          "residual_sq": 1.1582098563207945e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.057569698999165,
+            3.9323991991700478,
+            3.059908326660627
+          ],
+          "residual_sq": 1.6539991122454127e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.042183785924996,
+            2.6303279231235073,
+            2.2665083204977834
+          ],
+          "residual_sq": 1.7590772035186747e-28
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.039854174527203,
+            1.7984495850209405,
+            1.7047100179101369
+          ],
+          "residual_sq": 8.430340443313408e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.038803554047165,
+            1.5419521232495774,
+            1.0958497761527828
+          ],
+          "residual_sq": 6.733991782278862e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.039681990866463,
+            1.0831143621263464,
+            0.735807450474942
+          ],
+          "residual_sq": 2.957630758557157e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.037983340098743,
+            0.816007067763445,
+            0.5723977669389255
+          ],
+          "residual_sq": 2.2036457689834502e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.038292301655625,
+            0.5472781974870237,
+            0.4455227860635202
+          ],
+          "residual_sq": 9.804054190462023e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.038545206095886,
+            0.5760630212390976,
+            0.5341940757272264
+          ],
+          "residual_sq": 1.7062852234654103e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.03816104763785,
+            0.5385749471716771,
+            0.4105438755220533
+          ],
+          "residual_sq": 1.867706864541655e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.038265468904086,
+            0.4592672197523709,
+            0.4000852617537024
+          ],
+          "residual_sq": 1.0420423995119236e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.038040764595099,
+            0.40965680130000626,
+            0.3320959850953306
+          ],
+          "residual_sq": 3.046347817736321e-32
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.038059188543517,
+            0.4437363947422285,
+            0.2810494844763064
+          ],
+          "residual_sq": 2.0989529733810814e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.03801402344892,
+            0.3420424400998967,
+            0.2582101472990129
+          ],
+          "residual_sq": 8.591816281625819e-32
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.037996659840164,
+            0.3099936499675811,
+            0.20421164105758197
+          ],
+          "residual_sq": 5.335661002121145e-32
+        }
+      ]
+    },
+    "source_tape_sha256": "5ed0b744fc14a7e6c3a652c9824a10b9ecf7ec1e79e4a1654057a0ba8ede3cc9",
+    "artifact_sha256": "05a46f383d5a944e240335a12d9ecea2a73e8efdd7a73d57a7ec080069275b6a"
+  },
+  {
+    "name": "plant1_energy_D-LowFreq",
+    "plant": "plant1",
+    "cost": "energy",
+    "method": "D-LowFreq",
+    "dimension": 8,
+    "fitted_scalar_parameters": 72,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 7.599999999999274e-05,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0005030000000000034,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 2048,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 4544,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 1,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "rank": 9,
+      "design_columns": 9,
+      "singular_values": [
+        12.730146130832829,
+        12.602125324065021,
+        8.112823645883832,
+        6.430179628163848,
+        4.918629448434152,
+        3.390549531123751,
+        2.7668154087068646,
+        2.1744404533052584,
+        1.87668190401225
+      ],
+      "residual_sq": 4.065584153215707e-28
+    },
+    "source_tape_sha256": "5ed0b744fc14a7e6c3a652c9824a10b9ecf7ec1e79e4a1654057a0ba8ede3cc9",
+    "artifact_sha256": "fb358ed9a37433eb75590215b59ca7937f491fdacc7c06162c8cc577c9db0a90"
+  },
+  {
+    "name": "plant1_energy_D-POD",
+    "plant": "plant1",
+    "cost": "energy",
+    "method": "D-POD",
+    "dimension": 8,
+    "fitted_scalar_parameters": 72,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.00029100000000001347,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0005090000000000094,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 2048,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 4544,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 1,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "rank": 9,
+      "design_columns": 9,
+      "singular_values": [
+        12.793183647970977,
+        12.618162078043756,
+        8.119242079971233,
+        6.471056333177528,
+        4.939703681464431,
+        3.51595592926064,
+        2.897197076904815,
+        2.300035711070553,
+        1.9509481725021618
+      ],
+      "residual_sq": 0.017400904576835793,
+      "snapshot_singular_values": [
+        12.79055738839539,
+        12.617926449019667,
+        6.545145502274353,
+        4.953799023795372,
+        3.543151587126357,
+        2.9068340375865707,
+        2.3074782604670077,
+        1.9510236180059475,
+        1.803083937745368,
+        1.1824923866948445,
+        1.102752959654046,
+        0.9694582214329764,
+        0.8159736366783393,
+        0.7607504304998604,
+        0.5662459488709727,
+        0.5329304657259821,
+        0.49285048012436944,
+        0.4494548778588252,
+        0.40435939217085914,
+        0.38458941082589093,
+        0.3718120126789407,
+        0.3294774829258245,
+        0.3060459737065687,
+        0.2882520464361488,
+        0.2479319164889313,
+        0.2065365695060329,
+        0.19855077900370557,
+        0.15953025355010303,
+        0.11811348382205038,
+        0.10479331341328944,
+        0.08967507962948662,
+        0.07281948477755815
+      ]
+    },
+    "source_tape_sha256": "5ed0b744fc14a7e6c3a652c9824a10b9ecf7ec1e79e4a1654057a0ba8ede3cc9",
+    "artifact_sha256": "57de23ede9b4136e7552e2f5ca0a3bb9ad69ff59b96e4478b30a0c2ffa183bf0"
+  },
+  {
+    "name": "plant1_energy_D-Balanced",
+    "plant": "plant1",
+    "cost": "energy",
+    "method": "D-Balanced",
+    "dimension": 8,
+    "fitted_scalar_parameters": 0,
+    "full_teacher_parameters": 96,
+    "fit_cpu": 0.0006790000000000129,
+    "fit_reused_across_costs": false,
+    "planning_cpu": 0.0004709999999999992,
+    "teacher_fit_cpu": 0.0003680000000000072,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 4096,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 6592,
+    "teacher_dense_bytes": 8448,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 0,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "spectral_radius": 0.9950124791926823,
+      "hankel_singular_values": [
+        0.7846828254270459,
+        0.6430370730374021,
+        0.06914018184136968,
+        0.046592311946241485,
+        0.008814191844459916,
+        0.0049375640642711684,
+        0.001377678370111903,
+        0.0006605965990178556,
+        0.00022656614700315665,
+        9.742890697475267e-05,
+        3.171307086296249e-05,
+        1.2692728864396465e-05,
+        3.3194226262575286e-06,
+        1.2154653091899439e-06,
+        2.2044849521439493e-07,
+        7.274935195792607e-08
+      ],
+      "reachable_numerical_rank": 16,
+      "gramian_eigenvalues": [
+        -2.584212781188193e-25,
+        -9.033328650440942e-49,
+        -8.89645215641418e-50,
+        -7.727598060886969e-50,
+        1.2447682405243522e-49,
+        4.518855985881535e-49,
+        5.461034051330848e-49,
+        2.1235111678295968e-48,
+        3.6977789656271785e-47,
+        1.0567925125900571e-45,
+        1.6848059787636012e-44,
+        3.0468095069755986e-43,
+        4.5939321298608704e-42,
+        8.02916619117033e-41,
+        1.763382908994231e-39,
+        1.4087392542137448e-37,
+        3.974821513483196e-14,
+        3.541203652778258e-13,
+        9.866069607579684e-12,
+        7.063063443914257e-11,
+        9.504297802286743e-10,
+        5.586275492259752e-09,
+        4.750463661625571e-08,
+        2.3956530613295854e-07,
+        1.563322169399311e-06,
+        6.622446893563225e-06,
+        4.784587759114595e-05,
+        0.00015292449393545303,
+        0.0017947969108707302,
+        0.0039877723845527496,
+        0.0831877724092083,
+        0.12416983366042875
+      ],
+      "biorthogonal_residual": 1.0207477520653787e-14,
+      "reachability_residual": 7.875883870499601e-17,
+      "observability_residual": 1.0281163304937006e-16,
+      "reduced_spectral_radius": 0.9950124757906884
+    },
+    "source_tape_sha256": "5ed0b744fc14a7e6c3a652c9824a10b9ecf7ec1e79e4a1654057a0ba8ede3cc9",
+    "artifact_sha256": "ae7e5061e60991c2b850121a1b08ea97b5c02174982d397bd98b77131260c2bb"
+  },
+  {
+    "name": "plant1_spatial_D-PhysicsID",
+    "plant": "plant1",
+    "cost": "spatial",
+    "method": "D-PhysicsID",
+    "dimension": 32,
+    "fitted_scalar_parameters": 2,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.0043279999999999985,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0006869999999999932,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 8464,
+    "basis_array_bytes": 0,
+    "gain_bytes": 7680,
+    "persistent_numeric_bytes": 16144,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 0,
+    "projection_multiply_adds_per_action": 0,
+    "fit_details": {
+      "parameters": [
+        0.49999999999999994,
+        0.09999999999999996
+      ],
+      "success": true,
+      "message": "`gtol` termination condition is satisfied.",
+      "nfev": 7,
+      "actual_residual_calls": 21,
+      "cost": 1.8176012151511932e-30,
+      "optimality": 5.428107220737384e-16,
+      "trace": [
+        {
+          "theta": [
+            1.0,
+            0.06
+          ],
+          "sse": 1.018717876785292
+        },
+        {
+          "theta": [
+            1.0000000149011612,
+            0.06
+          ],
+          "sse": 1.0187179291648731
+        },
+        {
+          "theta": [
+            1.0,
+            0.06000001490116119
+          ],
+          "sse": 1.0187177476252978
+        },
+        {
+          "theta": [
+            0.6787779152179269,
+            0.09203060361427431
+          ],
+          "sse": 0.11327744069046028
+        },
+        {
+          "theta": [
+            0.678777930119088,
+            0.09203060361427431
+          ],
+          "sse": 0.11327745877319728
+        },
+        {
+          "theta": [
+            0.6787779152179269,
+            0.09203061851543551
+          ],
+          "sse": 0.11327742070276735
+        },
+        {
+          "theta": [
+            0.538303465510384,
+            0.10000679419159472
+          ],
+          "sse": 0.0049374331729002945
+        },
+        {
+          "theta": [
+            0.5383034804115452,
+            0.10000679419159472
+          ],
+          "sse": 0.004937437014483598
+        },
+        {
+          "theta": [
+            0.538303465510384,
+            0.10000680909275592
+          ],
+          "sse": 0.004937433107921647
+        },
+        {
+          "theta": [
+            0.5025446662040343,
+            0.1000366688778303
+          ],
+          "sse": 2.1889015063528516e-05
+        },
+        {
+          "theta": [
+            0.5025446811051955,
+            0.1000366688778303
+          ],
+          "sse": 2.1889270272330886e-05
+        },
+        {
+          "theta": [
+            0.5025446662040343,
+            0.1000366837789915
+          ],
+          "sse": 2.1889094466931368e-05
+        },
+        {
+          "theta": [
+            0.5000127202008622,
+            0.10000017325348633
+          ],
+          "sse": 5.4671664832187e-10
+        },
+        {
+          "theta": [
+            0.5000127351020234,
+            0.10000017325348633
+          ],
+          "sse": 5.479931724321625e-10
+        },
+        {
+          "theta": [
+            0.5000127202008622,
+            0.10000018815464752
+          ],
+          "sse": 5.471096796941909e-10
+        },
+        {
+          "theta": [
+            0.5000000003211754,
+            0.10000000000430645
+          ],
+          "sse": 3.4850221687898163e-19
+        },
+        {
+          "theta": [
+            0.5000000152223366,
+            0.10000000000430645
+          ],
+          "sse": 7.798195515775976e-16
+        },
+        {
+          "theta": [
+            0.5000000003211754,
+            0.10000001490546764
+          ],
+          "sse": 1.621510854387842e-14
+        },
+        {
+          "theta": [
+            0.49999999999999994,
+            0.09999999999999996
+          ],
+          "sse": 3.635202430302387e-30
+        },
+        {
+          "theta": [
+            0.5000000149011612,
+            0.09999999999999996
+          ],
+          "sse": 7.472586475334208e-16
+        },
+        {
+          "theta": [
+            0.49999999999999994,
+            0.10000001490116116
+          ],
+          "sse": 1.6205393194571808e-14
+        }
+      ]
+    },
+    "source_tape_sha256": "5ed0b744fc14a7e6c3a652c9824a10b9ecf7ec1e79e4a1654057a0ba8ede3cc9",
+    "artifact_sha256": "adb45a8886e7c8765aa396a7c195d7e491708cdaf5f6dcd441e8cc8b701c652b"
+  },
+  {
+    "name": "plant1_spatial_D-FullID",
+    "plant": "plant1",
+    "cost": "spatial",
+    "method": "D-FullID",
+    "dimension": 32,
+    "fitted_scalar_parameters": 96,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.0003680000000000072,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0006820000000000159,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 8448,
+    "basis_array_bytes": 0,
+    "gain_bytes": 7680,
+    "persistent_numeric_bytes": 16128,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 16,
+    "projection_multiply_adds_per_action": 0,
+    "fit_details": {
+      "block_fits": [
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            12.382933424329044,
+            12.29351391625369,
+            8.031144199498012
+          ],
+          "residual_sq": 1.2386155621690702e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.08340121741168,
+            6.657010455144224,
+            5.32433968927835
+          ],
+          "residual_sq": 1.1582098563207945e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.057569698999165,
+            3.9323991991700478,
+            3.059908326660627
+          ],
+          "residual_sq": 1.6539991122454127e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.042183785924996,
+            2.6303279231235073,
+            2.2665083204977834
+          ],
+          "residual_sq": 1.7590772035186747e-28
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.039854174527203,
+            1.7984495850209405,
+            1.7047100179101369
+          ],
+          "residual_sq": 8.430340443313408e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.038803554047165,
+            1.5419521232495774,
+            1.0958497761527828
+          ],
+          "residual_sq": 6.733991782278862e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.039681990866463,
+            1.0831143621263464,
+            0.735807450474942
+          ],
+          "residual_sq": 2.957630758557157e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.037983340098743,
+            0.816007067763445,
+            0.5723977669389255
+          ],
+          "residual_sq": 2.2036457689834502e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.038292301655625,
+            0.5472781974870237,
+            0.4455227860635202
+          ],
+          "residual_sq": 9.804054190462023e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.038545206095886,
+            0.5760630212390976,
+            0.5341940757272264
+          ],
+          "residual_sq": 1.7062852234654103e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.03816104763785,
+            0.5385749471716771,
+            0.4105438755220533
+          ],
+          "residual_sq": 1.867706864541655e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.038265468904086,
+            0.4592672197523709,
+            0.4000852617537024
+          ],
+          "residual_sq": 1.0420423995119236e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.038040764595099,
+            0.40965680130000626,
+            0.3320959850953306
+          ],
+          "residual_sq": 3.046347817736321e-32
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.038059188543517,
+            0.4437363947422285,
+            0.2810494844763064
+          ],
+          "residual_sq": 2.0989529733810814e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.03801402344892,
+            0.3420424400998967,
+            0.2582101472990129
+          ],
+          "residual_sq": 8.591816281625819e-32
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.037996659840164,
+            0.3099936499675811,
+            0.20421164105758197
+          ],
+          "residual_sq": 5.335661002121145e-32
+        }
+      ]
+    },
+    "source_tape_sha256": "5ed0b744fc14a7e6c3a652c9824a10b9ecf7ec1e79e4a1654057a0ba8ede3cc9",
+    "artifact_sha256": "b69465de2b217d2a8b26c2c74483a5c2dd32c0db1c6872b572f4f0060c5046ff"
+  },
+  {
+    "name": "plant1_spatial_D-LowFreq",
+    "plant": "plant1",
+    "cost": "spatial",
+    "method": "D-LowFreq",
+    "dimension": 8,
+    "fitted_scalar_parameters": 72,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 7.599999999999274e-05,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0005060000000000064,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 2048,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 4544,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 1,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "rank": 9,
+      "design_columns": 9,
+      "singular_values": [
+        12.730146130832829,
+        12.602125324065021,
+        8.112823645883832,
+        6.430179628163848,
+        4.918629448434152,
+        3.390549531123751,
+        2.7668154087068646,
+        2.1744404533052584,
+        1.87668190401225
+      ],
+      "residual_sq": 4.065584153215707e-28
+    },
+    "source_tape_sha256": "5ed0b744fc14a7e6c3a652c9824a10b9ecf7ec1e79e4a1654057a0ba8ede3cc9",
+    "artifact_sha256": "39dc107e31e06430339c084eaa428cc0fc0b88484c7d1a509a1ecd17890db129"
+  },
+  {
+    "name": "plant1_spatial_D-POD",
+    "plant": "plant1",
+    "cost": "spatial",
+    "method": "D-POD",
+    "dimension": 8,
+    "fitted_scalar_parameters": 72,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.00029100000000001347,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0005000000000000004,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 2048,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 4544,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 1,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "rank": 9,
+      "design_columns": 9,
+      "singular_values": [
+        12.793183647970977,
+        12.618162078043756,
+        8.119242079971233,
+        6.471056333177528,
+        4.939703681464431,
+        3.51595592926064,
+        2.897197076904815,
+        2.300035711070553,
+        1.9509481725021618
+      ],
+      "residual_sq": 0.017400904576835793,
+      "snapshot_singular_values": [
+        12.79055738839539,
+        12.617926449019667,
+        6.545145502274353,
+        4.953799023795372,
+        3.543151587126357,
+        2.9068340375865707,
+        2.3074782604670077,
+        1.9510236180059475,
+        1.803083937745368,
+        1.1824923866948445,
+        1.102752959654046,
+        0.9694582214329764,
+        0.8159736366783393,
+        0.7607504304998604,
+        0.5662459488709727,
+        0.5329304657259821,
+        0.49285048012436944,
+        0.4494548778588252,
+        0.40435939217085914,
+        0.38458941082589093,
+        0.3718120126789407,
+        0.3294774829258245,
+        0.3060459737065687,
+        0.2882520464361488,
+        0.2479319164889313,
+        0.2065365695060329,
+        0.19855077900370557,
+        0.15953025355010303,
+        0.11811348382205038,
+        0.10479331341328944,
+        0.08967507962948662,
+        0.07281948477755815
+      ]
+    },
+    "source_tape_sha256": "5ed0b744fc14a7e6c3a652c9824a10b9ecf7ec1e79e4a1654057a0ba8ede3cc9",
+    "artifact_sha256": "52581f19faf3be7a6fa07cd23a2317c14c91f5d5053f3c43498b7c2470ea305e"
+  },
+  {
+    "name": "plant1_spatial_D-Balanced",
+    "plant": "plant1",
+    "cost": "spatial",
+    "method": "D-Balanced",
+    "dimension": 8,
+    "fitted_scalar_parameters": 0,
+    "full_teacher_parameters": 96,
+    "fit_cpu": 0.0006990000000000052,
+    "fit_reused_across_costs": false,
+    "planning_cpu": 0.0004760000000000042,
+    "teacher_fit_cpu": 0.0003680000000000072,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 4096,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 6592,
+    "teacher_dense_bytes": 8448,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 0,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "spectral_radius": 0.9950124791926823,
+      "hankel_singular_values": [
+        1.2037277549802599,
+        1.0906927268141309,
+        0.07733324859241883,
+        0.050768470176113974,
+        0.009095443747547576,
+        0.005013996519494503,
+        0.0013896986009461019,
+        0.0006630084329715494,
+        0.00022708140746737016,
+        9.760292768654582e-05,
+        3.1730572029073004e-05,
+        1.2706068672949727e-05,
+        3.319828357606837e-06,
+        1.2159796892361704e-06,
+        2.2045254209997024e-07,
+        7.275623077729866e-08
+      ],
+      "reachable_numerical_rank": 16,
+      "gramian_eigenvalues": [
+        -2.584212781188193e-25,
+        -9.033328650440942e-49,
+        -8.89645215641418e-50,
+        -7.727598060886969e-50,
+        1.2447682405243522e-49,
+        4.518855985881535e-49,
+        5.461034051330848e-49,
+        2.1235111678295968e-48,
+        3.6977789656271785e-47,
+        1.0567925125900571e-45,
+        1.6848059787636012e-44,
+        3.0468095069755986e-43,
+        4.5939321298608704e-42,
+        8.02916619117033e-41,
+        1.763382908994231e-39,
+        1.4087392542137448e-37,
+        3.974821513483196e-14,
+        3.541203652778258e-13,
+        9.866069607579684e-12,
+        7.063063443914257e-11,
+        9.504297802286743e-10,
+        5.586275492259752e-09,
+        4.750463661625571e-08,
+        2.3956530613295854e-07,
+        1.563322169399311e-06,
+        6.622446893563225e-06,
+        4.784587759114595e-05,
+        0.00015292449393545303,
+        0.0017947969108707302,
+        0.0039877723845527496,
+        0.0831877724092083,
+        0.12416983366042875
+      ],
+      "biorthogonal_residual": 2.2327085485714204e-14,
+      "reachability_residual": 7.875883870499601e-17,
+      "observability_residual": 6.456127442406611e-17,
+      "reduced_spectral_radius": 0.9950124885680345
+    },
+    "source_tape_sha256": "5ed0b744fc14a7e6c3a652c9824a10b9ecf7ec1e79e4a1654057a0ba8ede3cc9",
+    "artifact_sha256": "af2f4f36c789ff52b18e0baddd3eba4b524692b8c1903e466ba87078563408bc"
+  },
+  {
+    "name": "plant2_energy_D-PhysicsID",
+    "plant": "plant2",
+    "cost": "energy",
+    "method": "D-PhysicsID",
+    "dimension": 32,
+    "fitted_scalar_parameters": 2,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.00475800000000004,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0006870000000000487,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 8464,
+    "basis_array_bytes": 0,
+    "gain_bytes": 7680,
+    "persistent_numeric_bytes": 16144,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 0,
+    "projection_multiply_adds_per_action": 0,
+    "fit_details": {
+      "parameters": [
+        1.5,
+        0.019999999999999993
+      ],
+      "success": true,
+      "message": "`gtol` termination condition is satisfied.",
+      "nfev": 8,
+      "actual_residual_calls": 24,
+      "cost": 9.263663841382835e-31,
+      "optimality": 5.583408872226504e-16,
+      "trace": [
+        {
+          "theta": [
+            1.0,
+            0.06
+          ],
+          "sse": 2.2517799074979274
+        },
+        {
+          "theta": [
+            1.0000000149011612,
+            0.06
+          ],
+          "sse": 2.2517798066953763
+        },
+        {
+          "theta": [
+            1.0,
+            0.06000001490116119
+          ],
+          "sse": 2.2517802128901114
+        },
+        {
+          "theta": [
+            1.3536832255879347,
+            0.03791166351693401
+          ],
+          "sse": 0.2805335901443544
+        },
+        {
+          "theta": [
+            1.3536832457593866,
+            0.03791166351693401
+          ],
+          "sse": 0.2805335476191898
+        },
+        {
+          "theta": [
+            1.3536832255879347,
+            0.0379116784180952
+          ],
+          "sse": 0.280533782992644
+        },
+        {
+          "theta": [
+            1.4776277763297037,
+            0.026157018414936183
+          ],
+          "sse": 0.01972683989728633
+        },
+        {
+          "theta": [
+            1.4776277983480732,
+            0.026157018414936183
+          ],
+          "sse": 0.019726832560528648
+        },
+        {
+          "theta": [
+            1.4776277763297037,
+            0.026157033316097377
+          ],
+          "sse": 0.019726915738030683
+        },
+        {
+          "theta": [
+            1.4994390496566807,
+            0.021326095330789545
+          ],
+          "sse": 0.0007668091605896486
+        },
+        {
+          "theta": [
+            1.4994390720000637,
+            0.021326095330789545
+          ],
+          "sse": 0.0007668089713241009
+        },
+        {
+          "theta": [
+            1.4994390496566807,
+            0.02132611023195074
+          ],
+          "sse": 0.0007668262700597237
+        },
+        {
+          "theta": [
+            1.5000015079937414,
+            0.020094981337134176
+          ],
+          "sse": 3.951575885338403e-06
+        },
+        {
+          "theta": [
+            1.5000015303455057,
+            0.020094981337134176
+          ],
+          "sse": 3.9515763999350185e-06
+        },
+        {
+          "theta": [
+            1.5000015079937414,
+            0.02009499623829537
+          ],
+          "sse": 3.952815499836195e-06
+        },
+        {
+          "theta": [
+            1.4999999995875142,
+            0.02000056633381491
+          ],
+          "sse": 1.4056935342372497e-10
+        },
+        {
+          "theta": [
+            1.500000021939256,
+            0.02000056633381491
+          ],
+          "sse": 1.4057300035672287e-10
+        },
+        {
+          "theta": [
+            1.4999999995875142,
+            0.020000581234976104
+          ],
+          "sse": 1.480638714157535e-10
+        },
+        {
+          "theta": [
+            1.5000000000000007,
+            0.020000000020362077
+          ],
+          "sse": 1.8171530404975694e-19
+        },
+        {
+          "theta": [
+            1.5000000223517425,
+            0.020000000020362077
+          ],
+          "sse": 3.786883638461065e-15
+        },
+        {
+          "theta": [
+            1.5000000000000007,
+            0.02000001492152327
+          ],
+          "sse": 9.758284153378454e-14
+        },
+        {
+          "theta": [
+            1.5,
+            0.019999999999999993
+          ],
+          "sse": 1.852732768276567e-30
+        },
+        {
+          "theta": [
+            1.5000000223517418,
+            0.019999999999999993
+          ],
+          "sse": 3.786701646751221e-15
+        },
+        {
+          "theta": [
+            1.5,
+            0.020000014901161187
+          ],
+          "sse": 9.731669791940084e-14
+        }
+      ]
+    },
+    "source_tape_sha256": "219fe7c7d7d094bfbcefefc86b7b14bd8f85d1ef53524a22aca9ad058442173a",
+    "artifact_sha256": "25bb76c07ba9fec196abf9448e435bbe01c6b2f88343712d95ed29477f78dc0f"
+  },
+  {
+    "name": "plant2_energy_D-FullID",
+    "plant": "plant2",
+    "cost": "energy",
+    "method": "D-FullID",
+    "dimension": 32,
+    "fitted_scalar_parameters": 96,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.0003849999999999687,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0006790000000000407,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 8448,
+    "basis_array_bytes": 0,
+    "gain_bytes": 7680,
+    "persistent_numeric_bytes": 16128,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 16,
+    "projection_multiply_adds_per_action": 0,
+    "fit_details": {
+      "block_fits": [
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            13.633259854634812,
+            11.018084233898342,
+            8.070464483035643
+          ],
+          "residual_sq": 5.653675572460645e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.386296554767243,
+            6.430605340238529,
+            5.81933761938151
+          ],
+          "residual_sq": 4.384432110014798e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.383575834110959,
+            4.121386399517608,
+            3.8867561140003333
+          ],
+          "residual_sq": 2.116058961607314e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.383264511102325,
+            2.833226884672823,
+            2.784190653597773
+          ],
+          "residual_sq": 2.3915680861273692e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.379902121476237,
+            2.118834302918845,
+            2.0350774970691194
+          ],
+          "residual_sq": 2.9002811498290203e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.38094030953999,
+            2.351812307657128,
+            2.1431564502454017
+          ],
+          "residual_sq": 5.852407687239052e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.37987549339459,
+            1.6545456645518406,
+            1.597760025073578
+          ],
+          "residual_sq": 1.8863192307996826e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.381459246665099,
+            1.5245775700165374,
+            1.4595233255198905
+          ],
+          "residual_sq": 5.619383549106556e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.38005074100613,
+            1.0722338399803706,
+            1.0277955568719663
+          ],
+          "residual_sq": 1.8780436576323716e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.38012592512529,
+            0.9316258223329308,
+            0.8831953903333435
+          ],
+          "residual_sq": 7.824622780464633e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.38013776654365,
+            1.0164204169136632,
+            0.9788198653882734
+          ],
+          "residual_sq": 1.0620870399093482e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.379986845772828,
+            0.6706012854099067,
+            0.6177916861072175
+          ],
+          "residual_sq": 7.292620309581207e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.379877519835446,
+            0.7081280896202803,
+            0.6721590447201677
+          ],
+          "residual_sq": 1.1098607030899938e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.380149383986595,
+            0.5426349907569585,
+            0.5206638731202976
+          ],
+          "residual_sq": 2.1667359983625907e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.380272826310948,
+            0.5068034125860303,
+            0.45409404413531707
+          ],
+          "residual_sq": 1.7144861449652017e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.379881071639318,
+            0.38430306152314325,
+            0.36943315933597554
+          ],
+          "residual_sq": 3.1979275961226157e-31
+        }
+      ]
+    },
+    "source_tape_sha256": "219fe7c7d7d094bfbcefefc86b7b14bd8f85d1ef53524a22aca9ad058442173a",
+    "artifact_sha256": "6a005c147e26a80139ed07317231704170f82cf2717008711697799ef499927c"
+  },
+  {
+    "name": "plant2_energy_D-LowFreq",
+    "plant": "plant2",
+    "cost": "energy",
+    "method": "D-LowFreq",
+    "dimension": 8,
+    "fitted_scalar_parameters": 72,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 7.099999999998774e-05,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0005100000000000104,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 2048,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 4544,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 1,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "rank": 9,
+      "design_columns": 9,
+      "singular_values": [
+        13.928140168493442,
+        11.085177997307474,
+        8.133501908383613,
+        6.1474631592186215,
+        5.71482283362,
+        3.9546166179252817,
+        3.6345229988677623,
+        2.6573888181069174,
+        2.514567312058723
+      ],
+      "residual_sq": 1.8609920979747178e-28
+    },
+    "source_tape_sha256": "219fe7c7d7d094bfbcefefc86b7b14bd8f85d1ef53524a22aca9ad058442173a",
+    "artifact_sha256": "082975aa2ec053065cfb58b29f27103ddffe6c4937fbf169411a373f215da9cc"
+  },
+  {
+    "name": "plant2_energy_D-POD",
+    "plant": "plant2",
+    "cost": "energy",
+    "method": "D-POD",
+    "dimension": 8,
+    "fitted_scalar_parameters": 72,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.0002869999999999817,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0005050000000000332,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 2048,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 4544,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 1,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "rank": 9,
+      "design_columns": 9,
+      "singular_values": [
+        13.934233321269614,
+        11.093510924085892,
+        8.134639786985396,
+        6.156573834941583,
+        5.723092553448958,
+        4.002897629837682,
+        3.6659305919881082,
+        3.1468553569614914,
+        2.8066472152365933
+      ],
+      "residual_sq": 0.07945102760534886,
+      "snapshot_singular_values": [
+        13.908758482241879,
+        10.909393810764335,
+        6.165936921544085,
+        5.773144666463573,
+        4.00303560195139,
+        3.6673060782471354,
+        3.1469352013709924,
+        2.808086572295703,
+        2.146577445106331,
+        2.0776667435216885,
+        1.968312346432883,
+        1.8074150386317758,
+        1.5927612052524,
+        1.548592863904168,
+        1.3678824952084023,
+        1.2393002031418776,
+        1.09041799848713,
+        1.0695200278786798,
+        0.9410834338436987,
+        0.8949376313759395,
+        0.7813270634580824,
+        0.7229561041866225,
+        0.6844124106971061,
+        0.647634071396172,
+        0.5921496245142728,
+        0.5612708850563844,
+        0.5070148399144739,
+        0.45941648925883305,
+        0.3418673766880284,
+        0.315092736892398,
+        0.25937654027511753,
+        0.24472879849919668
+      ]
+    },
+    "source_tape_sha256": "219fe7c7d7d094bfbcefefc86b7b14bd8f85d1ef53524a22aca9ad058442173a",
+    "artifact_sha256": "44cf3c1ad1fb21fc01aef039c6e32c4345593e0e7f68b384ad88245e4f12fe73"
+  },
+  {
+    "name": "plant2_energy_D-Balanced",
+    "plant": "plant2",
+    "cost": "energy",
+    "method": "D-Balanced",
+    "dimension": 8,
+    "fitted_scalar_parameters": 0,
+    "full_teacher_parameters": 96,
+    "fit_cpu": 0.0006219999999999559,
+    "fit_reused_across_costs": false,
+    "planning_cpu": 0.00047400000000002995,
+    "teacher_fit_cpu": 0.0003849999999999687,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 4096,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 6592,
+    "teacher_dense_bytes": 8448,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 0,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "spectral_radius": 0.9990004998333745,
+      "hankel_singular_values": [
+        3.5958611778754603,
+        3.5481906332725615,
+        0.3619241400729981,
+        0.35236065060209,
+        0.08045582057751365,
+        0.07726416588836103,
+        0.02613070258629912,
+        0.024738651762836066,
+        0.010320097598603228,
+        0.009624485020137085,
+        0.004455841643711798,
+        0.004092892802264771,
+        0.0018876834549327755,
+        0.0017124506014438447,
+        0.0006338306705408419,
+        0.0005698604945097327
+      ],
+      "reachable_numerical_rank": 16,
+      "gramian_eigenvalues": [
+        -2.918721970444188e-18,
+        7.55967057320467e-41,
+        1.2133490165209304e-40,
+        2.1361355694778393e-37,
+        3.2376048428362097e-37,
+        2.413197524348499e-36,
+        3.855598055568023e-36,
+        1.6096881645110644e-35,
+        2.4580826339741266e-35,
+        1.5226985984344036e-34,
+        2.3600880739268755e-34,
+        1.0093440138185724e-33,
+        1.662796199535888e-33,
+        6.417473355019768e-33,
+        1.2708120055602624e-32,
+        4.8146633457876023e-32,
+        6.924135884273046e-07,
+        8.534917685954875e-07,
+        5.358988533589074e-06,
+        6.490552157984994e-06,
+        2.439381782434148e-05,
+        2.8926031695843785e-05,
+        9.516588526798071e-05,
+        0.00010965458396381923,
+        0.0003973606633189173,
+        0.00044389404404794624,
+        0.002153232733631183,
+        0.002335662701895088,
+        0.019826111124024378,
+        0.02091802263005902,
+        0.5031373798912673,
+        0.5167486502106343
+      ],
+      "biorthogonal_residual": 1.59742144726027e-14,
+      "reachability_residual": 8.573645553489621e-17,
+      "observability_residual": 1.105602693776378e-16,
+      "reduced_spectral_radius": 0.9990004983348305
+    },
+    "source_tape_sha256": "219fe7c7d7d094bfbcefefc86b7b14bd8f85d1ef53524a22aca9ad058442173a",
+    "artifact_sha256": "1343976fff428be015ba8d2df335953fed7adfb4af6bb4e0c951529b16a6fddc"
+  },
+  {
+    "name": "plant2_spatial_D-PhysicsID",
+    "plant": "plant2",
+    "cost": "spatial",
+    "method": "D-PhysicsID",
+    "dimension": 32,
+    "fitted_scalar_parameters": 2,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.00475800000000004,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0006889999999999952,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 8464,
+    "basis_array_bytes": 0,
+    "gain_bytes": 7680,
+    "persistent_numeric_bytes": 16144,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 0,
+    "projection_multiply_adds_per_action": 0,
+    "fit_details": {
+      "parameters": [
+        1.5,
+        0.019999999999999993
+      ],
+      "success": true,
+      "message": "`gtol` termination condition is satisfied.",
+      "nfev": 8,
+      "actual_residual_calls": 24,
+      "cost": 9.263663841382835e-31,
+      "optimality": 5.583408872226504e-16,
+      "trace": [
+        {
+          "theta": [
+            1.0,
+            0.06
+          ],
+          "sse": 2.2517799074979274
+        },
+        {
+          "theta": [
+            1.0000000149011612,
+            0.06
+          ],
+          "sse": 2.2517798066953763
+        },
+        {
+          "theta": [
+            1.0,
+            0.06000001490116119
+          ],
+          "sse": 2.2517802128901114
+        },
+        {
+          "theta": [
+            1.3536832255879347,
+            0.03791166351693401
+          ],
+          "sse": 0.2805335901443544
+        },
+        {
+          "theta": [
+            1.3536832457593866,
+            0.03791166351693401
+          ],
+          "sse": 0.2805335476191898
+        },
+        {
+          "theta": [
+            1.3536832255879347,
+            0.0379116784180952
+          ],
+          "sse": 0.280533782992644
+        },
+        {
+          "theta": [
+            1.4776277763297037,
+            0.026157018414936183
+          ],
+          "sse": 0.01972683989728633
+        },
+        {
+          "theta": [
+            1.4776277983480732,
+            0.026157018414936183
+          ],
+          "sse": 0.019726832560528648
+        },
+        {
+          "theta": [
+            1.4776277763297037,
+            0.026157033316097377
+          ],
+          "sse": 0.019726915738030683
+        },
+        {
+          "theta": [
+            1.4994390496566807,
+            0.021326095330789545
+          ],
+          "sse": 0.0007668091605896486
+        },
+        {
+          "theta": [
+            1.4994390720000637,
+            0.021326095330789545
+          ],
+          "sse": 0.0007668089713241009
+        },
+        {
+          "theta": [
+            1.4994390496566807,
+            0.02132611023195074
+          ],
+          "sse": 0.0007668262700597237
+        },
+        {
+          "theta": [
+            1.5000015079937414,
+            0.020094981337134176
+          ],
+          "sse": 3.951575885338403e-06
+        },
+        {
+          "theta": [
+            1.5000015303455057,
+            0.020094981337134176
+          ],
+          "sse": 3.9515763999350185e-06
+        },
+        {
+          "theta": [
+            1.5000015079937414,
+            0.02009499623829537
+          ],
+          "sse": 3.952815499836195e-06
+        },
+        {
+          "theta": [
+            1.4999999995875142,
+            0.02000056633381491
+          ],
+          "sse": 1.4056935342372497e-10
+        },
+        {
+          "theta": [
+            1.500000021939256,
+            0.02000056633381491
+          ],
+          "sse": 1.4057300035672287e-10
+        },
+        {
+          "theta": [
+            1.4999999995875142,
+            0.020000581234976104
+          ],
+          "sse": 1.480638714157535e-10
+        },
+        {
+          "theta": [
+            1.5000000000000007,
+            0.020000000020362077
+          ],
+          "sse": 1.8171530404975694e-19
+        },
+        {
+          "theta": [
+            1.5000000223517425,
+            0.020000000020362077
+          ],
+          "sse": 3.786883638461065e-15
+        },
+        {
+          "theta": [
+            1.5000000000000007,
+            0.02000001492152327
+          ],
+          "sse": 9.758284153378454e-14
+        },
+        {
+          "theta": [
+            1.5,
+            0.019999999999999993
+          ],
+          "sse": 1.852732768276567e-30
+        },
+        {
+          "theta": [
+            1.5000000223517418,
+            0.019999999999999993
+          ],
+          "sse": 3.786701646751221e-15
+        },
+        {
+          "theta": [
+            1.5,
+            0.020000014901161187
+          ],
+          "sse": 9.731669791940084e-14
+        }
+      ]
+    },
+    "source_tape_sha256": "219fe7c7d7d094bfbcefefc86b7b14bd8f85d1ef53524a22aca9ad058442173a",
+    "artifact_sha256": "9570759c3252eb2dee9d32e7d302cf2f75e4e463daa4c7ec5649bd85f4547ddc"
+  },
+  {
+    "name": "plant2_spatial_D-FullID",
+    "plant": "plant2",
+    "cost": "spatial",
+    "method": "D-FullID",
+    "dimension": 32,
+    "fitted_scalar_parameters": 96,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.0003849999999999687,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0006979999999999764,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 8448,
+    "basis_array_bytes": 0,
+    "gain_bytes": 7680,
+    "persistent_numeric_bytes": 16128,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 16,
+    "projection_multiply_adds_per_action": 0,
+    "fit_details": {
+      "block_fits": [
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            13.633259854634812,
+            11.018084233898342,
+            8.070464483035643
+          ],
+          "residual_sq": 5.653675572460645e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.386296554767243,
+            6.430605340238529,
+            5.81933761938151
+          ],
+          "residual_sq": 4.384432110014798e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.383575834110959,
+            4.121386399517608,
+            3.8867561140003333
+          ],
+          "residual_sq": 2.116058961607314e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.383264511102325,
+            2.833226884672823,
+            2.784190653597773
+          ],
+          "residual_sq": 2.3915680861273692e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.379902121476237,
+            2.118834302918845,
+            2.0350774970691194
+          ],
+          "residual_sq": 2.9002811498290203e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.38094030953999,
+            2.351812307657128,
+            2.1431564502454017
+          ],
+          "residual_sq": 5.852407687239052e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.37987549339459,
+            1.6545456645518406,
+            1.597760025073578
+          ],
+          "residual_sq": 1.8863192307996826e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.381459246665099,
+            1.5245775700165374,
+            1.4595233255198905
+          ],
+          "residual_sq": 5.619383549106556e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.38005074100613,
+            1.0722338399803706,
+            1.0277955568719663
+          ],
+          "residual_sq": 1.8780436576323716e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.38012592512529,
+            0.9316258223329308,
+            0.8831953903333435
+          ],
+          "residual_sq": 7.824622780464633e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.38013776654365,
+            1.0164204169136632,
+            0.9788198653882734
+          ],
+          "residual_sq": 1.0620870399093482e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.379986845772828,
+            0.6706012854099067,
+            0.6177916861072175
+          ],
+          "residual_sq": 7.292620309581207e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.379877519835446,
+            0.7081280896202803,
+            0.6721590447201677
+          ],
+          "residual_sq": 1.1098607030899938e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.380149383986595,
+            0.5426349907569585,
+            0.5206638731202976
+          ],
+          "residual_sq": 2.1667359983625907e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.380272826310948,
+            0.5068034125860303,
+            0.45409404413531707
+          ],
+          "residual_sq": 1.7144861449652017e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.379881071639318,
+            0.38430306152314325,
+            0.36943315933597554
+          ],
+          "residual_sq": 3.1979275961226157e-31
+        }
+      ]
+    },
+    "source_tape_sha256": "219fe7c7d7d094bfbcefefc86b7b14bd8f85d1ef53524a22aca9ad058442173a",
+    "artifact_sha256": "8d28fbdd568f26145e67b660e3a9619b14aa7c366fffd6103fc3ceae2f0d6c58"
+  },
+  {
+    "name": "plant2_spatial_D-LowFreq",
+    "plant": "plant2",
+    "cost": "spatial",
+    "method": "D-LowFreq",
+    "dimension": 8,
+    "fitted_scalar_parameters": 72,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 7.099999999998774e-05,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0005139999999999589,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 2048,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 4544,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 1,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "rank": 9,
+      "design_columns": 9,
+      "singular_values": [
+        13.928140168493442,
+        11.085177997307474,
+        8.133501908383613,
+        6.1474631592186215,
+        5.71482283362,
+        3.9546166179252817,
+        3.6345229988677623,
+        2.6573888181069174,
+        2.514567312058723
+      ],
+      "residual_sq": 1.8609920979747178e-28
+    },
+    "source_tape_sha256": "219fe7c7d7d094bfbcefefc86b7b14bd8f85d1ef53524a22aca9ad058442173a",
+    "artifact_sha256": "de485839c85c506ec4905c6755fbf567f0db3b3e2dab28aa9a93b0f9be8747ee"
+  },
+  {
+    "name": "plant2_spatial_D-POD",
+    "plant": "plant2",
+    "cost": "spatial",
+    "method": "D-POD",
+    "dimension": 8,
+    "fitted_scalar_parameters": 72,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.0002869999999999817,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0005090000000000372,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 2048,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 4544,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 1,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "rank": 9,
+      "design_columns": 9,
+      "singular_values": [
+        13.934233321269614,
+        11.093510924085892,
+        8.134639786985396,
+        6.156573834941583,
+        5.723092553448958,
+        4.002897629837682,
+        3.6659305919881082,
+        3.1468553569614914,
+        2.8066472152365933
+      ],
+      "residual_sq": 0.07945102760534886,
+      "snapshot_singular_values": [
+        13.908758482241879,
+        10.909393810764335,
+        6.165936921544085,
+        5.773144666463573,
+        4.00303560195139,
+        3.6673060782471354,
+        3.1469352013709924,
+        2.808086572295703,
+        2.146577445106331,
+        2.0776667435216885,
+        1.968312346432883,
+        1.8074150386317758,
+        1.5927612052524,
+        1.548592863904168,
+        1.3678824952084023,
+        1.2393002031418776,
+        1.09041799848713,
+        1.0695200278786798,
+        0.9410834338436987,
+        0.8949376313759395,
+        0.7813270634580824,
+        0.7229561041866225,
+        0.6844124106971061,
+        0.647634071396172,
+        0.5921496245142728,
+        0.5612708850563844,
+        0.5070148399144739,
+        0.45941648925883305,
+        0.3418673766880284,
+        0.315092736892398,
+        0.25937654027511753,
+        0.24472879849919668
+      ]
+    },
+    "source_tape_sha256": "219fe7c7d7d094bfbcefefc86b7b14bd8f85d1ef53524a22aca9ad058442173a",
+    "artifact_sha256": "7b0d57d04b9cfad323edeaf8818a52871bdbb23ec5c5201d063f07945cc8d1cc"
+  },
+  {
+    "name": "plant2_spatial_D-Balanced",
+    "plant": "plant2",
+    "cost": "spatial",
+    "method": "D-Balanced",
+    "dimension": 8,
+    "fitted_scalar_parameters": 0,
+    "full_teacher_parameters": 96,
+    "fit_cpu": 0.0006289999999999907,
+    "fit_reused_across_costs": false,
+    "planning_cpu": 0.0004709999999999992,
+    "teacher_fit_cpu": 0.0003849999999999687,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 4096,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 6592,
+    "teacher_dense_bytes": 8448,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 0,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "spectral_radius": 0.9990004998333745,
+      "hankel_singular_values": [
+        5.809659613424477,
+        5.779741761289754,
+        0.4050227155793223,
+        0.39639910976426956,
+        0.08287569307414706,
+        0.07975277000117052,
+        0.026405215389577127,
+        0.025018247156762003,
+        0.010371016284854855,
+        0.009674628185178157,
+        0.004468664953329655,
+        0.00410500048345736,
+        0.0018911616175182257,
+        0.001715785385740037,
+        0.0006344496515685685,
+        0.0005704982413899269
+      ],
+      "reachable_numerical_rank": 16,
+      "gramian_eigenvalues": [
+        -2.918721970444188e-18,
+        7.55967057320467e-41,
+        1.2133490165209304e-40,
+        2.1361355694778393e-37,
+        3.2376048428362097e-37,
+        2.413197524348499e-36,
+        3.855598055568023e-36,
+        1.6096881645110644e-35,
+        2.4580826339741266e-35,
+        1.5226985984344036e-34,
+        2.3600880739268755e-34,
+        1.0093440138185724e-33,
+        1.662796199535888e-33,
+        6.417473355019768e-33,
+        1.2708120055602624e-32,
+        4.8146633457876023e-32,
+        6.924135884273046e-07,
+        8.534917685954875e-07,
+        5.358988533589074e-06,
+        6.490552157984994e-06,
+        2.439381782434148e-05,
+        2.8926031695843785e-05,
+        9.516588526798071e-05,
+        0.00010965458396381923,
+        0.0003973606633189173,
+        0.00044389404404794624,
+        0.002153232733631183,
+        0.002335662701895088,
+        0.019826111124024378,
+        0.02091802263005902,
+        0.5031373798912673,
+        0.5167486502106343
+      ],
+      "biorthogonal_residual": 1.6387141209932624e-14,
+      "reachability_residual": 8.573645553489621e-17,
+      "observability_residual": 6.162327708588763e-17,
+      "reduced_spectral_radius": 0.9990004552400225
+    },
+    "source_tape_sha256": "219fe7c7d7d094bfbcefefc86b7b14bd8f85d1ef53524a22aca9ad058442173a",
+    "artifact_sha256": "e13474fa453d0cbbafb28ae17a80f866d72196455160ef8b7b303927e31874a2"
+  },
+  {
+    "name": "plant3_energy_D-PhysicsID",
+    "plant": "plant3",
+    "cost": "energy",
+    "method": "D-PhysicsID",
+    "dimension": 32,
+    "fitted_scalar_parameters": 2,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.004103000000000023,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0006929999999999992,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 8464,
+    "basis_array_bytes": 0,
+    "gain_bytes": 7680,
+    "persistent_numeric_bytes": 16144,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 0,
+    "projection_multiply_adds_per_action": 0,
+    "fit_details": {
+      "parameters": [
+        1.5000000000000002,
+        0.10000000000000002
+      ],
+      "success": true,
+      "message": "`gtol` termination condition is satisfied.",
+      "nfev": 7,
+      "actual_residual_calls": 21,
+      "cost": 6.326803047617045e-31,
+      "optimality": 6.549558456010737e-16,
+      "trace": [
+        {
+          "theta": [
+            1.0,
+            0.06
+          ],
+          "sse": 0.9054715553492638
+        },
+        {
+          "theta": [
+            1.0000000149011612,
+            0.06
+          ],
+          "sse": 0.9054715102602346
+        },
+        {
+          "theta": [
+            1.0,
+            0.06000001490116119
+          ],
+          "sse": 0.9054714175099625
+        },
+        {
+          "theta": [
+            1.3184445119115487,
+            0.09196525695922704
+          ],
+          "sse": 0.10067891192673731
+        },
+        {
+          "theta": [
+            1.3184445315579028,
+            0.09196525695922704
+          ],
+          "sse": 0.10067889125761367
+        },
+        {
+          "theta": [
+            1.3184445119115487,
+            0.09196527186038823
+          ],
+          "sse": 0.10067889050851996
+        },
+        {
+          "theta": [
+            1.4605033284031712,
+            0.10001141523635904
+          ],
+          "sse": 0.004472206364098412
+        },
+        {
+          "theta": [
+            1.4605033501663667,
+            0.10001141523635904
+          ],
+          "sse": 0.004472201435661859
+        },
+        {
+          "theta": [
+            1.4605033284031712,
+            0.10001143013752023
+          ],
+          "sse": 0.004472206300626882
+        },
+        {
+          "theta": [
+            1.4973056117542833,
+            0.10003899277403959
+          ],
+          "sse": 2.092911918038438e-05
+        },
+        {
+          "theta": [
+            1.4973056340658757,
+            0.10003899277403959
+          ],
+          "sse": 2.0928774508150065e-05
+        },
+        {
+          "theta": [
+            1.4973056117542833,
+            0.10003900767520078
+          ],
+          "sse": 2.092920851033968e-05
+        },
+        {
+          "theta": [
+            1.4999857751188295,
+            0.10000019421649262
+          ],
+          "sse": 5.830193053514338e-10
+        },
+        {
+          "theta": [
+            1.4999857974703592,
+            0.10000019421649262
+          ],
+          "sse": 5.811976985591432e-10
+        },
+        {
+          "theta": [
+            1.4999857751188295,
+            0.10000020911765381
+          ],
+          "sse": 5.834834835437321e-10
+        },
+        {
+          "theta": [
+            1.499999999599014,
+            0.1000000000053759
+          ],
+          "sse": 4.631980118971924e-19
+        },
+        {
+          "theta": [
+            1.5000000219507559,
+            0.1000000000053759
+          ],
+          "sse": 1.3813694615091512e-15
+        },
+        {
+          "theta": [
+            1.499999999599014,
+            0.1000000149065371
+          ],
+          "sse": 1.716232910655727e-14
+        },
+        {
+          "theta": [
+            1.5000000000000002,
+            0.10000000000000002
+          ],
+          "sse": 1.265360609523409e-30
+        },
+        {
+          "theta": [
+            1.500000022351742,
+            0.10000000000000002
+          ],
+          "sse": 1.4322965462377893e-15
+        },
+        {
+          "theta": [
+            1.5000000000000002,
+            0.10000001490116121
+          ],
+          "sse": 1.7149491860896248e-14
+        }
+      ]
+    },
+    "source_tape_sha256": "7f962b0dde3b39e867177fa42e89404db677a98eae118d6ef8db3680b5f9b1c8",
+    "artifact_sha256": "b88a8b5dbb6482324388537243ba6d838bf6f29e6a1c3a98d5b11a806869ff2f"
+  },
+  {
+    "name": "plant3_energy_D-FullID",
+    "plant": "plant3",
+    "cost": "energy",
+    "method": "D-FullID",
+    "dimension": 32,
+    "fitted_scalar_parameters": 96,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.00036000000000002697,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0006800000000000139,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 8448,
+    "basis_array_bytes": 0,
+    "gain_bytes": 7680,
+    "persistent_numeric_bytes": 16128,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 16,
+    "projection_multiply_adds_per_action": 0,
+    "fit_details": {
+      "block_fits": [
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            9.849619843667904,
+            8.687601577938633,
+            8.059832897605364
+          ],
+          "residual_sq": 1.1808395813038381e-28
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.518797907979788,
+            5.976795955841986,
+            4.151451002196322
+          ],
+          "residual_sq": 1.7694101644117583e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.488245527753621,
+            3.655107660858491,
+            3.183868754602512
+          ],
+          "residual_sq": 7.44265445170254e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.474633097099057,
+            2.6642021536466385,
+            2.5316763751815943
+          ],
+          "residual_sq": 2.8175100018413727e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.474804401215561,
+            1.7823680739534773,
+            1.6523931146925654
+          ],
+          "residual_sq": 2.3711253783169576e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.473089384536593,
+            1.198290402512277,
+            1.0570417307607476
+          ],
+          "residual_sq": 1.0267415276653926e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.47360867035102,
+            1.0654825808613715,
+            0.9377433894162637
+          ],
+          "residual_sq": 8.831556600577136e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.472976586006922,
+            0.7298134994171077,
+            0.6569328336481788
+          ],
+          "residual_sq": 2.0704339957429874e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.472977153496673,
+            0.7191148647334512,
+            0.6960184871909595
+          ],
+          "residual_sq": 1.2414961491048391e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.472994424406588,
+            0.7317203977403215,
+            0.5954199157336343
+          ],
+          "residual_sq": 3.6433719832426715e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.472904577164506,
+            0.5764701974338099,
+            0.4204492261021801
+          ],
+          "residual_sq": 6.487484206408159e-32
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.472907148094917,
+            0.4809289437786132,
+            0.3108501007710568
+          ],
+          "residual_sq": 5.239193709886805e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.4730038899501,
+            0.4521643643105882,
+            0.32670554680855945
+          ],
+          "residual_sq": 6.135364890755319e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.47290212695305,
+            0.39175165471687745,
+            0.30701109983269276
+          ],
+          "residual_sq": 2.762645056693203e-32
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.472908388515231,
+            0.35394194412991303,
+            0.26950945926357417
+          ],
+          "residual_sq": 5.422485569438979e-32
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.472887396238994,
+            0.32104219125385125,
+            0.24108331782865555
+          ],
+          "residual_sq": 1.2349108695045285e-31
+        }
+      ]
+    },
+    "source_tape_sha256": "7f962b0dde3b39e867177fa42e89404db677a98eae118d6ef8db3680b5f9b1c8",
+    "artifact_sha256": "70b69b294bd135a1fb7d30c627a8ad6fe2fcf9afbfd08acb90207b949e4c7446"
+  },
+  {
+    "name": "plant3_energy_D-LowFreq",
+    "plant": "plant3",
+    "cost": "energy",
+    "method": "D-LowFreq",
+    "dimension": 8,
+    "fitted_scalar_parameters": 72,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 7.299999999998974e-05,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0005229999999999957,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 2048,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 4544,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 1,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "rank": 9,
+      "design_columns": 9,
+      "singular_values": [
+        9.999262010868181,
+        8.7181133757969,
+        8.229169645866444,
+        5.915639247006712,
+        4.164741827019362,
+        3.5304489036740643,
+        3.071939579448953,
+        2.377976935527968,
+        2.2083266256199128
+      ],
+      "residual_sq": 2.5067616966388507e-27
+    },
+    "source_tape_sha256": "7f962b0dde3b39e867177fa42e89404db677a98eae118d6ef8db3680b5f9b1c8",
+    "artifact_sha256": "1eca2c7277b9e733bad80079172c6c3695692f1ef6335c9f2db797d503bc1029"
+  },
+  {
+    "name": "plant3_energy_D-POD",
+    "plant": "plant3",
+    "cost": "energy",
+    "method": "D-POD",
+    "dimension": 8,
+    "fitted_scalar_parameters": 72,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.0002829999999999777,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0005219999999999669,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 2048,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 4544,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 1,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "rank": 9,
+      "design_columns": 9,
+      "singular_values": [
+        10.002268001416665,
+        8.721984740317465,
+        8.233595384476427,
+        5.9321385818273304,
+        4.1960584568654165,
+        3.5882555728264527,
+        3.1282344692610167,
+        2.563139486410602,
+        2.2647945964432856
+      ],
+      "residual_sq": 0.03384451063723187,
+      "snapshot_singular_values": [
+        9.988985930284443,
+        8.437246921175772,
+        5.987108586414732,
+        4.214518444223912,
+        3.613182683641447,
+        3.154143278892833,
+        2.563139678904691,
+        2.265065168775336,
+        1.561130261795477,
+        1.473563502489794,
+        1.2331068800691567,
+        1.101822904573538,
+        0.9436081977891171,
+        0.835414653329595,
+        0.7984487238067084,
+        0.7493535815936551,
+        0.7112290201641902,
+        0.633964252874548,
+        0.6049341671171995,
+        0.49900446381993235,
+        0.40813048896546694,
+        0.38832787438681976,
+        0.36129132931846625,
+        0.3219895060430768,
+        0.3006025151306029,
+        0.2596274063951181,
+        0.25498402535731834,
+        0.2079856905107079,
+        0.17286271321205965,
+        0.14800123649420013,
+        0.1386422075230496,
+        0.1334436207414453
+      ]
+    },
+    "source_tape_sha256": "7f962b0dde3b39e867177fa42e89404db677a98eae118d6ef8db3680b5f9b1c8",
+    "artifact_sha256": "c37b565e8313c03c27600cb8ec52e07df087961d0211fce8a3f8506b85190217"
+  },
+  {
+    "name": "plant3_energy_D-Balanced",
+    "plant": "plant3",
+    "cost": "energy",
+    "method": "D-Balanced",
+    "dimension": 8,
+    "fitted_scalar_parameters": 0,
+    "full_teacher_parameters": 96,
+    "fit_cpu": 0.0006059999999999954,
+    "fit_reused_across_costs": false,
+    "planning_cpu": 0.0004809999999999537,
+    "teacher_fit_cpu": 0.00036000000000002697,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 4096,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 6592,
+    "teacher_dense_bytes": 8448,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 0,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "spectral_radius": 0.9950124791926825,
+      "hankel_singular_values": [
+        0.7395741882856905,
+        0.6918466293853687,
+        0.07473318761636208,
+        0.06532463010106455,
+        0.014303549471919582,
+        0.011644058274815728,
+        0.0033044522737544794,
+        0.0024942991557191157,
+        0.0008242842618907251,
+        0.0005773285118285515,
+        0.00019426929723196732,
+        0.0001287764078762157,
+        3.6331733229675945e-05,
+        2.3225709405295336e-05,
+        4.4624768782718055e-06,
+        2.753930547952768e-06
+      ],
+      "reachable_numerical_rank": 16,
+      "gramian_eigenvalues": [
+        -3.907089671033092e-22,
+        -1.7558797337022922e-49,
+        2.0544900331461505e-50,
+        3.2373602455496745e-48,
+        1.7461790162691294e-47,
+        7.609195899811272e-46,
+        6.747541569202011e-45,
+        2.2658890786563294e-43,
+        1.1944222543104656e-42,
+        1.8585068203313365e-41,
+        9.739628537308022e-41,
+        1.9028207324032305e-39,
+        1.0986031043158634e-38,
+        1.0509431462504283e-37,
+        8.26254873602866e-37,
+        2.8708164080809375e-35,
+        5.969512375151263e-11,
+        1.5433091198930766e-10,
+        3.770421383688802e-09,
+        9.039891837100993e-09,
+        1.0110165509791446e-07,
+        2.2551921431874276e-07,
+        1.6220490527771808e-06,
+        3.301973902987321e-06,
+        2.0401321986442906e-05,
+        3.624110850993791e-05,
+        0.00024947309438106536,
+        0.0003798354864176413,
+        0.0034368709229194933,
+        0.004513173403104445,
+        0.09547697613758496,
+        0.10912707679410401
+      ],
+      "biorthogonal_residual": 2.4858772951271643e-14,
+      "reachability_residual": 8.872403940923996e-17,
+      "observability_residual": 3.975707005556535e-17,
+      "reduced_spectral_radius": 0.9950124706164497
+    },
+    "source_tape_sha256": "7f962b0dde3b39e867177fa42e89404db677a98eae118d6ef8db3680b5f9b1c8",
+    "artifact_sha256": "e7d14ed4e608790f631d681a1d64f8b10e35d865bdce69e6dd4f577a1cc2f872"
+  },
+  {
+    "name": "plant3_spatial_D-PhysicsID",
+    "plant": "plant3",
+    "cost": "spatial",
+    "method": "D-PhysicsID",
+    "dimension": 32,
+    "fitted_scalar_parameters": 2,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.004103000000000023,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0006879999999999664,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 8464,
+    "basis_array_bytes": 0,
+    "gain_bytes": 7680,
+    "persistent_numeric_bytes": 16144,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 0,
+    "projection_multiply_adds_per_action": 0,
+    "fit_details": {
+      "parameters": [
+        1.5000000000000002,
+        0.10000000000000002
+      ],
+      "success": true,
+      "message": "`gtol` termination condition is satisfied.",
+      "nfev": 7,
+      "actual_residual_calls": 21,
+      "cost": 6.326803047617045e-31,
+      "optimality": 6.549558456010737e-16,
+      "trace": [
+        {
+          "theta": [
+            1.0,
+            0.06
+          ],
+          "sse": 0.9054715553492638
+        },
+        {
+          "theta": [
+            1.0000000149011612,
+            0.06
+          ],
+          "sse": 0.9054715102602346
+        },
+        {
+          "theta": [
+            1.0,
+            0.06000001490116119
+          ],
+          "sse": 0.9054714175099625
+        },
+        {
+          "theta": [
+            1.3184445119115487,
+            0.09196525695922704
+          ],
+          "sse": 0.10067891192673731
+        },
+        {
+          "theta": [
+            1.3184445315579028,
+            0.09196525695922704
+          ],
+          "sse": 0.10067889125761367
+        },
+        {
+          "theta": [
+            1.3184445119115487,
+            0.09196527186038823
+          ],
+          "sse": 0.10067889050851996
+        },
+        {
+          "theta": [
+            1.4605033284031712,
+            0.10001141523635904
+          ],
+          "sse": 0.004472206364098412
+        },
+        {
+          "theta": [
+            1.4605033501663667,
+            0.10001141523635904
+          ],
+          "sse": 0.004472201435661859
+        },
+        {
+          "theta": [
+            1.4605033284031712,
+            0.10001143013752023
+          ],
+          "sse": 0.004472206300626882
+        },
+        {
+          "theta": [
+            1.4973056117542833,
+            0.10003899277403959
+          ],
+          "sse": 2.092911918038438e-05
+        },
+        {
+          "theta": [
+            1.4973056340658757,
+            0.10003899277403959
+          ],
+          "sse": 2.0928774508150065e-05
+        },
+        {
+          "theta": [
+            1.4973056117542833,
+            0.10003900767520078
+          ],
+          "sse": 2.092920851033968e-05
+        },
+        {
+          "theta": [
+            1.4999857751188295,
+            0.10000019421649262
+          ],
+          "sse": 5.830193053514338e-10
+        },
+        {
+          "theta": [
+            1.4999857974703592,
+            0.10000019421649262
+          ],
+          "sse": 5.811976985591432e-10
+        },
+        {
+          "theta": [
+            1.4999857751188295,
+            0.10000020911765381
+          ],
+          "sse": 5.834834835437321e-10
+        },
+        {
+          "theta": [
+            1.499999999599014,
+            0.1000000000053759
+          ],
+          "sse": 4.631980118971924e-19
+        },
+        {
+          "theta": [
+            1.5000000219507559,
+            0.1000000000053759
+          ],
+          "sse": 1.3813694615091512e-15
+        },
+        {
+          "theta": [
+            1.499999999599014,
+            0.1000000149065371
+          ],
+          "sse": 1.716232910655727e-14
+        },
+        {
+          "theta": [
+            1.5000000000000002,
+            0.10000000000000002
+          ],
+          "sse": 1.265360609523409e-30
+        },
+        {
+          "theta": [
+            1.500000022351742,
+            0.10000000000000002
+          ],
+          "sse": 1.4322965462377893e-15
+        },
+        {
+          "theta": [
+            1.5000000000000002,
+            0.10000001490116121
+          ],
+          "sse": 1.7149491860896248e-14
+        }
+      ]
+    },
+    "source_tape_sha256": "7f962b0dde3b39e867177fa42e89404db677a98eae118d6ef8db3680b5f9b1c8",
+    "artifact_sha256": "b88ad56c9c519ca0cf705319b62a736a57a8088f60ba1eb8efac3f40b89a2939"
+  },
+  {
+    "name": "plant3_spatial_D-FullID",
+    "plant": "plant3",
+    "cost": "spatial",
+    "method": "D-FullID",
+    "dimension": 32,
+    "fitted_scalar_parameters": 96,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.00036000000000002697,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0006899999999999684,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 8448,
+    "basis_array_bytes": 0,
+    "gain_bytes": 7680,
+    "persistent_numeric_bytes": 16128,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 16,
+    "projection_multiply_adds_per_action": 0,
+    "fit_details": {
+      "block_fits": [
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            9.849619843667904,
+            8.687601577938633,
+            8.059832897605364
+          ],
+          "residual_sq": 1.1808395813038381e-28
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.518797907979788,
+            5.976795955841986,
+            4.151451002196322
+          ],
+          "residual_sq": 1.7694101644117583e-29
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.488245527753621,
+            3.655107660858491,
+            3.183868754602512
+          ],
+          "residual_sq": 7.44265445170254e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.474633097099057,
+            2.6642021536466385,
+            2.5316763751815943
+          ],
+          "residual_sq": 2.8175100018413727e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.474804401215561,
+            1.7823680739534773,
+            1.6523931146925654
+          ],
+          "residual_sq": 2.3711253783169576e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.473089384536593,
+            1.198290402512277,
+            1.0570417307607476
+          ],
+          "residual_sq": 1.0267415276653926e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.47360867035102,
+            1.0654825808613715,
+            0.9377433894162637
+          ],
+          "residual_sq": 8.831556600577136e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.472976586006922,
+            0.7298134994171077,
+            0.6569328336481788
+          ],
+          "residual_sq": 2.0704339957429874e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.472977153496673,
+            0.7191148647334512,
+            0.6960184871909595
+          ],
+          "residual_sq": 1.2414961491048391e-30
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.472994424406588,
+            0.7317203977403215,
+            0.5954199157336343
+          ],
+          "residual_sq": 3.6433719832426715e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.472904577164506,
+            0.5764701974338099,
+            0.4204492261021801
+          ],
+          "residual_sq": 6.487484206408159e-32
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.472907148094917,
+            0.4809289437786132,
+            0.3108501007710568
+          ],
+          "residual_sq": 5.239193709886805e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.4730038899501,
+            0.4521643643105882,
+            0.32670554680855945
+          ],
+          "residual_sq": 6.135364890755319e-31
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.47290212695305,
+            0.39175165471687745,
+            0.30701109983269276
+          ],
+          "residual_sq": 2.762645056693203e-32
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.472908388515231,
+            0.35394194412991303,
+            0.26950945926357417
+          ],
+          "residual_sq": 5.422485569438979e-32
+        },
+        {
+          "rank": 3,
+          "design_columns": 3,
+          "singular_values": [
+            8.472887396238994,
+            0.32104219125385125,
+            0.24108331782865555
+          ],
+          "residual_sq": 1.2349108695045285e-31
+        }
+      ]
+    },
+    "source_tape_sha256": "7f962b0dde3b39e867177fa42e89404db677a98eae118d6ef8db3680b5f9b1c8",
+    "artifact_sha256": "e18c42b03684addb8b1446892762c7ab0169111887c1a14a88fe0fd3d00b1570"
+  },
+  {
+    "name": "plant3_spatial_D-LowFreq",
+    "plant": "plant3",
+    "cost": "spatial",
+    "method": "D-LowFreq",
+    "dimension": 8,
+    "fitted_scalar_parameters": 72,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 7.299999999998974e-05,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0005200000000000204,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 2048,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 4544,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 1,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "rank": 9,
+      "design_columns": 9,
+      "singular_values": [
+        9.999262010868181,
+        8.7181133757969,
+        8.229169645866444,
+        5.915639247006712,
+        4.164741827019362,
+        3.5304489036740643,
+        3.071939579448953,
+        2.377976935527968,
+        2.2083266256199128
+      ],
+      "residual_sq": 2.5067616966388507e-27
+    },
+    "source_tape_sha256": "7f962b0dde3b39e867177fa42e89404db677a98eae118d6ef8db3680b5f9b1c8",
+    "artifact_sha256": "47be71c3eba80812dde36c9db9c8405464d289933221d4578ed8854c72667659"
+  },
+  {
+    "name": "plant3_spatial_D-POD",
+    "plant": "plant3",
+    "cost": "spatial",
+    "method": "D-POD",
+    "dimension": 8,
+    "fitted_scalar_parameters": 72,
+    "full_teacher_parameters": 0,
+    "fit_cpu": 0.0002829999999999777,
+    "fit_reused_across_costs": true,
+    "planning_cpu": 0.0005110000000000392,
+    "teacher_fit_cpu": 0,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 2048,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 4544,
+    "teacher_dense_bytes": 0,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 1,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "rank": 9,
+      "design_columns": 9,
+      "singular_values": [
+        10.002268001416665,
+        8.721984740317465,
+        8.233595384476427,
+        5.9321385818273304,
+        4.1960584568654165,
+        3.5882555728264527,
+        3.1282344692610167,
+        2.563139486410602,
+        2.2647945964432856
+      ],
+      "residual_sq": 0.03384451063723187,
+      "snapshot_singular_values": [
+        9.988985930284443,
+        8.437246921175772,
+        5.987108586414732,
+        4.214518444223912,
+        3.613182683641447,
+        3.154143278892833,
+        2.563139678904691,
+        2.265065168775336,
+        1.561130261795477,
+        1.473563502489794,
+        1.2331068800691567,
+        1.101822904573538,
+        0.9436081977891171,
+        0.835414653329595,
+        0.7984487238067084,
+        0.7493535815936551,
+        0.7112290201641902,
+        0.633964252874548,
+        0.6049341671171995,
+        0.49900446381993235,
+        0.40813048896546694,
+        0.38832787438681976,
+        0.36129132931846625,
+        0.3219895060430768,
+        0.3006025151306029,
+        0.2596274063951181,
+        0.25498402535731834,
+        0.2079856905107079,
+        0.17286271321205965,
+        0.14800123649420013,
+        0.1386422075230496,
+        0.1334436207414453
+      ]
+    },
+    "source_tape_sha256": "7f962b0dde3b39e867177fa42e89404db677a98eae118d6ef8db3680b5f9b1c8",
+    "artifact_sha256": "0201626c96d41279ac5c41b58de353cd44bb5b464390c639ea9c2b5d34d7d279"
+  },
+  {
+    "name": "plant3_spatial_D-Balanced",
+    "plant": "plant3",
+    "cost": "spatial",
+    "method": "D-Balanced",
+    "dimension": 8,
+    "fitted_scalar_parameters": 0,
+    "full_teacher_parameters": 96,
+    "fit_cpu": 0.0006389999999999452,
+    "fit_reused_across_costs": false,
+    "planning_cpu": 0.00046400000000001995,
+    "teacher_fit_cpu": 0.00036000000000002697,
+    "model_array_bytes": 576,
+    "basis_array_bytes": 4096,
+    "gain_bytes": 1920,
+    "persistent_numeric_bytes": 6592,
+    "teacher_dense_bytes": 8448,
+    "shared_training_array_bytes": 104000,
+    "observed_transitions": 200,
+    "lqr_solves": 30,
+    "fit_linear_solves": 0,
+    "projection_multiply_adds_per_action": 256,
+    "fit_details": {
+      "spectral_radius": 0.9950124791926825,
+      "hankel_singular_values": [
+        1.1738035639486242,
+        1.1425311602666401,
+        0.08268494145973003,
+        0.07335753749039324,
+        0.01478091010418715,
+        0.012024873465996136,
+        0.0033476847285631365,
+        0.0025217474759316677,
+        0.0008282701795104368,
+        0.0005798028145908616,
+        0.000194556210132084,
+        0.00012901879175472697,
+        3.634421767051378e-05,
+        2.3239857873874713e-05,
+        4.4626744163710335e-06,
+        2.754183588980522e-06
+      ],
+      "reachable_numerical_rank": 16,
+      "gramian_eigenvalues": [
+        -3.907089671033092e-22,
+        -1.7558797337022922e-49,
+        2.0544900331461505e-50,
+        3.2373602455496745e-48,
+        1.7461790162691294e-47,
+        7.609195899811272e-46,
+        6.747541569202011e-45,
+        2.2658890786563294e-43,
+        1.1944222543104656e-42,
+        1.8585068203313365e-41,
+        9.739628537308022e-41,
+        1.9028207324032305e-39,
+        1.0986031043158634e-38,
+        1.0509431462504283e-37,
+        8.26254873602866e-37,
+        2.8708164080809375e-35,
+        5.969512375151263e-11,
+        1.5433091198930766e-10,
+        3.770421383688802e-09,
+        9.039891837100993e-09,
+        1.0110165509791446e-07,
+        2.2551921431874276e-07,
+        1.6220490527771808e-06,
+        3.301973902987321e-06,
+        2.0401321986442906e-05,
+        3.624110850993791e-05,
+        0.00024947309438106536,
+        0.0003798354864176413,
+        0.0034368709229194933,
+        0.004513173403104445,
+        0.09547697613758496,
+        0.10912707679410401
+      ],
+      "biorthogonal_residual": 1.3678577465883495e-14,
+      "reachability_residual": 8.872403940923996e-17,
+      "observability_residual": 4.6088387175412754e-17,
+      "reduced_spectral_radius": 0.9950122440941257
+    },
+    "source_tape_sha256": "7f962b0dde3b39e867177fa42e89404db677a98eae118d6ef8db3680b5f9b1c8",
+    "artifact_sha256": "639f41e1d59c782644df2b7f5f6aa6b5fc8c2c8ae797322bd95e96f9daac9c55"
+  }
+]

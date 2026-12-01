@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/ControlOrientedOperators/scripts/external_controlgym.py", line 14, in <module>
+    import controlgym
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/ControlOrientedOperators/.cache/controlgym/controlgym/__init__.py", line 1, in <module>
+    from controlgym.envs import make
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/ControlOrientedOperators/.cache/controlgym/controlgym/envs/__init__.py", line 1, in <module>
+    from controlgym.envs.linear_control import LinearControlEnv
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/ControlOrientedOperators/.cache/controlgym/controlgym/envs/linear_control.py", line 2, in <module>
+    import gymnasium
+ModuleNotFoundError: No module named 'gymnasium'

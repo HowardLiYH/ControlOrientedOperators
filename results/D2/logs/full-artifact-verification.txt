@@ -1,0 +1,22 @@
+test_actual_parameter_and_model_recovery (test_artifacts.ArtifactTests.test_actual_parameter_and_model_recovery) ... ok
+test_bytes_hashes_rank_and_controller_lifts (test_artifacts.ArtifactTests.test_bytes_hashes_rank_and_controller_lifts) ... ok
+test_complete_matrix_and_alias (test_artifacts.ArtifactTests.test_complete_matrix_and_alias) ... ok
+test_every_raw_trajectory_and_cost (test_artifacts.ArtifactTests.test_every_raw_trajectory_and_cost) ... /Users/yuhaoli/Documents/ChatGPT/Research/ControlOrientedOperators/tests/test_artifacts.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/yuhaoli/Documents/ChatGPT/Research/ControlOrientedOperators/results/D2/raw.csv' mode='r' encoding='utf-8'>
+  raw=list(csv.DictReader((OUT/'raw.csv').open()))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_high_resolution_lifted_cost_additive_tail (test_artifacts.ArtifactTests.test_high_resolution_lifted_cost_additive_tail) ... ok
+test_ledger_and_seed_domains (test_artifacts.ArtifactTests.test_ledger_and_seed_domains) ... ok
+test_cross_time_terms_and_budget (test_numerics.NumericalTests.test_cross_time_terms_and_budget) ... ok
+test_lqr_stacked_optimization (test_numerics.NumericalTests.test_lqr_stacked_optimization) ... ok
+test_modal_sign_phase_damping_and_forcing (test_numerics.NumericalTests.test_modal_sign_phase_damping_and_forcing) ... ok
+test_no_mutation_eval_isolation_and_continuation (test_numerics.NumericalTests.test_no_mutation_eval_isolation_and_continuation) ... ok
+test_ols_singular_and_noisy (test_numerics.NumericalTests.test_ols_singular_and_noisy) ... ok
+test_parseval_fft_mean_and_actuator (test_numerics.NumericalTests.test_parseval_fft_mean_and_actuator) ... ok
+test_performance_identity_and_exact_quadrature (test_numerics.NumericalTests.test_performance_identity_and_exact_quadrature) ... ok
+test_reduction_coordinates_gramians_and_unstable_rejection (test_numerics.NumericalTests.test_reduction_coordinates_gramians_and_unstable_rejection) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.465s
+
+OK

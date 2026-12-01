@@ -1,0 +1,38 @@
+{
+  "contracts": {
+    "contracts/00_RESEARCH_LIFECYCLE.md": "861f1afd042f71d0cee140a4e6f9664695bb76f079d5d0e64f057b45ab6abd8f",
+    "contracts/04_OPTION_D_IMPLEMENTATION.md": "b2bd0cc4f501aeae44e334cbaf48f877a009c4f27a32173b8e180b42e229becb",
+    "contracts/PROMPT_D.md": "7b01d4250c032d61886c9e44f631e6cd13ff38eb17a71c05645610a7a58d1600",
+    "contracts/README_START_HERE.md": "8a1504785ad385f7d7a864b2ae5240af23532492f88ebf98842e54f00d555b1b"
+  },
+  "benchmarks": {
+    "controlgym": {
+      "commit": "86f4d02680c1c5f20e1f6b3a846b5ed57cbc3852",
+      "files": {
+        "controlgym/envs/convection_diffusion_reaction.py": "1c743725c3ddad1cf9adefdede065cfccc2fb26a6fc55c171430950d4f9dcd5c",
+        "controlgym/envs/pde.py": "d8f0392fa9a859595f7bd2cb77d27b45c827510c13c8d0280571e5bbd377ce3e",
+        "controlgym/envs/utils.py": "a2d99e1b2f661a764d59e9a0e1bdea8637e0120f07541d183e8c531110ba765f",
+        "pyproject.toml": "8c495c721063019a84a32f24c40e6e5d6e14f6c2887ff476661cf572e452392f",
+        "LICENSE": "cfcbbb46b8f67c00ce211c2704dbf95314a98a947912940ee88f20914d8782bc"
+      }
+    },
+    "PDEControlGym": {
+      "commit": "96e1661954a0781c27cf015cf38845a81044403e",
+      "files": {
+        "pde_control_gym/src/environments1d/parabolic.py": "ba6faf1d9cb7fb8826edc7ec2855dc724929749bd7bf8bc58c86cbe222f259ed",
+        "pde_control_gym/src/environments1d/base_env_1d.py": "aa281823c2f1c1fe796db4dd362556489562db15d3ee1976644b46f5c57dd5ac",
+        "README.md": "b9a7ad6334bd989fea12da410ab20fc3af120801d0cf17f83f91dd485afdbd43",
+        "setup.py": "98756877b0c025b63c53f61b114a95662e0d4e2b23cd525469867dfad90caace"
+      }
+    }
+  },
+  "papers": {
+    "opinf_2016.pdf": "590f8222e1de47acaac7f735f59f97efba099097166e7910902ee9fb1358087e",
+    "rowley_2005.pdf": "ede1f3c3fecd560ef86598feeafa71248e686fb050874c625378f4f66ad9859a",
+    "grepl_patera_2005.pdf": "2132730d85427a02da5435b6d6de8ade06ac474f864b74746a045765cd3f9a2c",
+    "mania_2019.pdf": "726e57aeb50cc57f0d29354b7e561e9cc01c39806801264bc17d7ba32038f3be",
+    "wagenmaker_2021.pdf": "ac578c3f5437d26f995ec36f0e0d6ac0c32c1ef05c37db00db396aa58738a88a",
+    "kaercher_grepl_2014.pdf": "b444d0f8436cb3ce5b50b92ccc7d789089d1b94a6451462d21eabfc4a97a386a",
+    "fno.pdf": "6cd2645d4a50d1a61a261529b33747c674d78851bdbe6993b0961f81a17dc6f2"
+  }
+}

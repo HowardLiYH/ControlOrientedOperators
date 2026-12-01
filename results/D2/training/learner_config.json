@@ -1,0 +1,26 @@
+{
+  "dt": 0.05,
+  "horizon": 30,
+  "rank": 8,
+  "costs": [
+    "energy",
+    "spatial"
+  ],
+  "physics_bounds": [
+    [
+      0.0,
+      0.005
+    ],
+    [
+      2.0,
+      0.2
+    ]
+  ],
+  "physics_start": [
+    1.0,
+    0.06
+  ],
+  "physics_max_residual_calls": 100,
+  "ols_rcond": 1e-12,
+  "balanced_gramian_rtol": 1e-13
+}
